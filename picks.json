@@ -8287,9 +8287,9 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
-  "updated": "2026-11-28T12:15:00Z",
+  "updated": "2026-11-28T23:10:00Z",
   "watch_top2": true,
   "unverified": false,
   "odds_now": -118,
@@ -8326,7 +8326,8 @@
    "Scoring per game: Kentucky 27.0 for / 25.6 against, Louisville 38.6 / 23.4",
    "Season margins say Louisville by +4.9; the pick needs a win",
    "Stats lean: supports (3 for, 0 against)"
-  ]
+  ],
+  "final": "Kentucky 24, Louisville 21"
  },
  {
   "confidence": "Medium",
