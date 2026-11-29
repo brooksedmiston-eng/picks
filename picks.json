@@ -8434,7 +8434,7 @@
   "pm_note": "not checked this run",
   "result": "",
   "legs": "",
-  "updated": "2026-11-28T12:15:00Z",
+  "updated": "2026-11-29T12:10:00Z",
   "watch_top2": true,
   "unverified": false,
   "odds_now": -111,
@@ -10545,7 +10545,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-29T12:10:00Z"
  },
  {
   "id": "ten-jax-jaxml",
@@ -10593,7 +10593,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-29T12:10:00Z"
  },
  {
   "id": "ne-lac-neml",
@@ -10605,13 +10605,13 @@
   "start": "2026-11-29T12:00:00-06:00",
   "pick": "Patriots ML",
   "odds_at_pick": -137,
-  "odds_now": -137,
-  "move": "none",
-  "my_pct": 62.3,
-  "book_pct": 55.4,
-  "edge": 6.8,
+  "odds_now": -150,
+  "move": "against",
+  "my_pct": 63.4,
+  "book_pct": 57.6,
+  "edge": 5.8,
   "stake": 10,
-  "to_win": 7.3,
+  "to_win": 6.67,
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
@@ -10621,7 +10621,7 @@
   "risk": "Road favorite in a low-total game (35.5); one turnover can swing it.",
   "bet_rule": "Staked: win-rate rule. Patriots ML at -150 or better.",
   "basis": "lookup.py nfl LAC NE: model 69.1%. Blend 0.5 model / 0.5 book. ScoresAndOdds consensus line (read directly).",
-  "timing": "Wait: check Sunday injury reports",
+  "timing": "Bet now: -150 is right at the limit; skip if it goes past -150",
   "live": {
    "lg": "football/nfl",
    "home": "Chargers",
@@ -10641,7 +10641,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-29T12:10:00Z"
  },
  {
   "id": "lv-cle-over",
@@ -10689,7 +10689,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-29T12:10:00Z"
  },
  {
   "id": "was-ari-over",
@@ -10737,7 +10737,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-29T12:10:00Z"
  },
  {
   "id": "sea-sf-over",
@@ -10785,7 +10785,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-29T12:10:00Z"
  },
  {
   "id": "atl-min-under",
@@ -10833,7 +10833,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-29T12:10:00Z"
  },
  {
   "id": "nyj-mia-miaplus",
@@ -10881,7 +10881,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-29T12:10:00Z"
  },
  {
   "id": "orl-was-wasplus",
