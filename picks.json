@@ -8240,9 +8240,9 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
-  "updated": "2026-11-28T12:15:00Z",
+  "updated": "2026-11-29T00:10:00Z",
   "watch_top2": true,
   "unverified": false,
   "odds_now": -440,
@@ -8279,7 +8279,8 @@
    "Scoring per game: Ohio State 34.3 for / 19.6 against, Michigan 18.3 / 17.6",
    "Season margins say Ohio State by +9.0; the pick needs a win",
    "Stats lean: supports (3 for, 0 against)"
-  ]
+  ],
+  "final": "Ohio State 45, Michigan 0"
  },
  {
   "confidence": "Medium",
@@ -8335,9 +8336,9 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
-  "updated": "2026-11-28T12:15:00Z",
+  "updated": "2026-11-29T00:10:00Z",
   "watch_top2": true,
   "unverified": true,
   "odds_now": -135,
@@ -8374,7 +8375,8 @@
    "Scoring per game: UCLA 30.9 for / 14.4 against, USC 30.9 / 24.2",
    "Season margins say UCLA by +6.9; the pick needs a win",
    "Stats lean: supports (3 for, 0 against)"
-  ]
+  ],
+  "final": "UCLA 10, USC 45"
  },
  {
   "confidence": "Medium",
@@ -8382,9 +8384,9 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
-  "updated": "2026-11-28T12:15:00Z",
+  "updated": "2026-11-29T00:10:00Z",
   "watch_top2": true,
   "unverified": true,
   "odds_now": 136,
@@ -8421,7 +8423,8 @@
    "Scoring per game: Clemson 20.9 for / 19.6 against, South Carolina 29.4 / 25.4",
    "Season margins say Clemson by +0.6; the pick needs a win",
    "Stats lean: mixed (2 for, 1 against)"
-  ]
+  ],
+  "final": "Clemson 21, South Carolina 17"
  },
  {
   "confidence": "Medium",
