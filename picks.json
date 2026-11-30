@@ -9217,13 +9217,13 @@
   "stake": 0,
   "to_win": 0,
   "confidence": "",
-  "why": "Lines not loaded this run (odds feed was partial); next refresh will retry",
+  "why": "7 games priced from ScoresAndOdds; no bet clears the win-rate bar",
   "risk": "",
   "bet_rule": "",
   "legs": "",
   "basis": "",
   "result": "",
-  "updated": "2026-11-28T05:40:00Z"
+  "updated": "2026-11-30T12:15:00Z"
  },
  {
   "id": "scan-2026-11-30-ncaab",
@@ -10649,19 +10649,19 @@
  },
  {
   "id": "lv-cle-over",
-  "day": "2026-11-29",
+  "day": "2026-11-30",
   "tier": "likely",
   "confidence": "Medium",
   "sport": "NFL",
   "game": "Raiders @ Browns",
-  "start": "2026-11-29T12:00:00-06:00",
-  "pick": "Over 39.5",
+  "start": "2026-11-30T19:15:00-06:00",
+  "pick": "Over 37.5",
   "odds_at_pick": -116,
-  "odds_now": -116,
+  "odds_now": -113,
   "move": "none",
-  "my_pct": 62.6,
-  "book_pct": 51.3,
-  "edge": 11.3,
+  "my_pct": 65.4,
+  "book_pct": 50.8,
+  "edge": 14.7,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -10669,7 +10669,7 @@
   "pm_note": "not checked this run",
   "result": "",
   "legs": "",
-  "why": "Model projects well over 39.5.",
+  "why": "Model projects well over 37.5. Moved to Monday night.",
   "risk": "Model runs high on low NFL totals; edge is too big to trust without a cause.",
   "bet_rule": "Watch only: injury news not verified. Over 39.5 at -120 or better.",
   "basis": "lookup.py nfl CLE LV: model 73.9%. Blend 0.5 model / 0.5 book. ScoresAndOdds consensus line (read directly).",
@@ -10680,7 +10680,7 @@
    "away": "Raiders",
    "mkt": "total",
    "side": "over",
-   "line": 39.5
+   "line": 37.5
   },
   "stats": [
    "LV 4-7 (away 3-3), last 5 1-4 (-10.4 margin)",
@@ -10693,7 +10693,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-11-29T12:10:00Z"
+  "updated": "2026-11-30T12:15:00Z"
  },
  {
   "id": "was-ari-over",
@@ -11089,5 +11089,53 @@
   "watch_top2": true,
   "updated": "2026-11-30T01:10:00Z",
   "final": "Nets 118, Hornets 116"
+ },
+ {
+  "id": "den-det-detml",
+  "day": "2026-11-30",
+  "tier": "likely",
+  "confidence": "Medium",
+  "sport": "NBA",
+  "game": "Nuggets @ Pistons",
+  "start": "2026-11-30T18:00:00-06:00",
+  "pick": "Pistons ML",
+  "odds_at_pick": -124,
+  "odds_now": -124,
+  "move": "none",
+  "my_pct": 57.3,
+  "book_pct": 53.2,
+  "edge": 4.1,
+  "stake": 0,
+  "to_win": 0,
+  "kalshi_pct": null,
+  "poly_pct": null,
+  "pm_note": "not checked this run",
+  "result": "",
+  "legs": "",
+  "why": "Model has the Pistons 61.4% at home.",
+  "risk": "Injury report not checked yet.",
+  "bet_rule": "Watch only: below the win-rate bar. Pistons ML at -135 or better.",
+  "basis": "lookup.py nba Pistons Nuggets: P(home wins)=61.4%. Blend 0.5/0.5. ScoresAndOdds line (read directly).",
+  "timing": "Wait: check the 5 PM injury report",
+  "live": {
+   "lg": "basketball/nba",
+   "home": "Pistons",
+   "away": "Nuggets",
+   "mkt": "ml",
+   "side": "home",
+   "line": 0
+  },
+  "stats": [
+   "Denver Nuggets 11-6 (away 7-2), last 5 4-1 (+2.6 margin)",
+   "Detroit Pistons 12-6 (home 4-3), last 5 3-2 (+6.6 margin)",
+   "Net rating: Detroit Pistons +4.4 (7th of 30), Denver Nuggets +2.3 (11th)",
+   "Scoring per game: Detroit Pistons 112.8 for / 106.7 against, Denver Nuggets 116.2 / 115.0",
+   "Off/Def rating: Detroit Pistons 112.0 / 105.9, Denver Nuggets 114.4 / 113.2; pace 100.7 vs 101.6",
+   "Season margins say Detroit Pistons by +4.4; the pick needs a win",
+   "Stats lean: supports (3 for, 0 against)"
+  ],
+  "unverified": false,
+  "watch_top2": true,
+  "updated": "2026-11-30T12:15:00Z"
  }
 ]
