@@ -8432,9 +8432,9 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
-  "updated": "2026-11-29T12:10:00Z",
+  "updated": "2026-11-30T01:10:00Z",
   "watch_top2": true,
   "unverified": false,
   "odds_now": -111,
@@ -8472,7 +8472,8 @@
    "ATS: IND 5-6-0, NYG 7-3-0; Over/Under: IND 6-5-0, NYG 6-4-0",
    "These teams' games average 45.1 total pts; line 41.5",
    "Stats lean: mixed (1 for, 0 against)"
-  ]
+  ],
+  "final": "Giants 34, Colts 30"
  },
  {
   "id": "scan-2026-11-27-nfl",
@@ -10519,7 +10520,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has the Texans 78.6% to win at home.",
   "risk": "Heavy favorite: small payout.",
@@ -10545,7 +10546,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-29T12:10:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Texans 26, Ravens 23"
  },
  {
   "id": "ten-jax-jaxml",
@@ -10567,7 +10569,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has the Jaguars 94.7% to win.",
   "risk": "Price is so short the payout barely covers the risk.",
@@ -10593,7 +10595,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-29T12:10:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Jaguars 37, Titans 20"
  },
  {
   "id": "ne-lac-neml",
@@ -10615,7 +10618,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has the Patriots 69.1% to win on the road; the book has 55.4%.",
   "risk": "Road favorite in a low-total game (35.5); one turnover can swing it.",
@@ -10641,7 +10644,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-29T12:10:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Patriots 35, Chargers 10"
  },
  {
   "id": "lv-cle-over",
@@ -10711,7 +10715,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model projects about 46 points.",
   "risk": "Check Sunday weather and injuries.",
@@ -10737,7 +10741,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-29T12:10:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Commanders 27, Cardinals 17"
  },
  {
   "id": "sea-sf-over",
@@ -10759,7 +10764,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects about 47 points.",
   "risk": "Divisional game; both defenses know each other.",
@@ -10785,7 +10790,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-29T12:10:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "49ers 20, Seahawks 17"
  },
  {
   "id": "atl-min-under",
@@ -10807,7 +10813,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects 36.4 points. The Vikings are 2-8 to the over this season.",
   "risk": "Indoor game; a defensive or return TD can push it over.",
@@ -10833,7 +10839,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-29T12:10:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Vikings 28, Falcons 14"
  },
  {
   "id": "nyj-mia-miaplus",
@@ -10855,7 +10862,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model rates these teams about even.",
   "risk": "Edge is too big to trust without a cause (Dolphins are 1-9).",
@@ -10881,7 +10888,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-11-29T12:10:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Jets 23, Dolphins 12"
  },
  {
   "id": "orl-was-wasplus",
@@ -10903,7 +10911,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects a near coin flip (Magic by 0.7).",
   "risk": "Injury news not checked yet.",
@@ -10929,7 +10937,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Magic 116, Wizards 91"
  },
  {
   "id": "ind-chi-over",
@@ -10951,7 +10960,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects 240 points.",
   "risk": "High total already; a slow start sinks it.",
@@ -10978,7 +10987,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Bulls 108, Pacers 107"
  },
  {
   "id": "okc-mil-under",
@@ -11000,7 +11010,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects 225 points.",
   "risk": "A Thunder blowout can still run up the score late.",
@@ -11027,7 +11037,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Bucks 119, Thunder 111"
  },
  {
   "id": "bkn-cha-under",
@@ -11049,7 +11060,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects well under 213.5.",
   "risk": "Edge too big to trust without a cause; check injuries.",
@@ -11076,6 +11087,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-11-28T12:15:00Z"
+  "updated": "2026-11-30T01:10:00Z",
+  "final": "Nets 118, Hornets 116"
  }
 ]
