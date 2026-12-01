@@ -11551,10 +11551,10 @@
   "result": "",
   "legs": "",
   "why": "Model has the Rockets 74% at home.",
-  "risk": "Short price; one off night loses it.",
+  "risk": "Rockets without VanVleet (rest); Raptors without Barrett and Leonard. Short price; one off night loses it.",
   "bet_rule": "Staked: win-rate rule. Rockets ML at -230 or better.",
   "basis": "lookup.py nba Rockets Raptors: model 74.1%. Blend 0.5/0.5. ScoresAndOdds line (read directly).",
-  "timing": "Wait: check the 5 PM Central injury report (tip time not confirmed)",
+  "timing": "Bet now: injury report checked; line steady at -222",
   "live": {
    "lg": "basketball/nba",
    "home": "Rockets",
@@ -11574,7 +11574,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-01T22:10:00Z"
  },
  {
   "id": "tor-hou-hou65",
@@ -11599,7 +11599,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects Rockets by about 8.5.",
-  "risk": "Injury report not checked yet.",
+  "risk": "Injuries: Rockets VanVleet out (rest), Crawford doubtful; Raptors Barrett and Leonard out, Graves questionable.",
   "bet_rule": "Watch only: below the win-rate bar. Rockets -6.5 at -110 or better.",
   "basis": "lookup.py nba Rockets Raptors: model 56.2%. Blend 0.5/0.5. ScoresAndOdds line (read directly).",
   "timing": "Wait: check the 5 PM Central injury report (tip time not confirmed)",
@@ -11622,7 +11622,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-01T22:10:00Z"
  },
  {
   "id": "tor-hou-over",
@@ -11647,7 +11647,7 @@
   "result": "",
   "legs": "",
   "why": "Model leans over in 7 of 8 games tonight, which looks like a model total bias; watch only.",
-  "risk": "Model total bias suspected.",
+  "risk": "Injuries: Rockets VanVleet out (rest), Crawford doubtful; Raptors Barrett and Leonard out, Graves questionable.",
   "bet_rule": "Watch only: injury news not verified. Over 217.5 at -115 or better.",
   "basis": "lookup.py nba Rockets Raptors: model 63.8%. Blend 0.5/0.5. ScoresAndOdds line (read directly).",
   "timing": "Wait: check the 5 PM Central injury report (tip time not confirmed)",
@@ -11671,7 +11671,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-01T22:10:00Z"
  },
  {
   "id": "lac-phx-over",
