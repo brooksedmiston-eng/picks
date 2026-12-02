@@ -11160,7 +11160,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model has the Cavaliers 67% at home.",
   "risk": "Injury report not checked yet.",
@@ -11186,7 +11186,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Pacers 124, Cavaliers 107"
  },
  {
   "id": "ind-cle-clem35",
@@ -11208,7 +11209,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects Cavaliers by about 6.",
   "risk": "Injury report not checked yet.",
@@ -11234,7 +11235,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Pacers 124, Cavaliers 107"
  },
  {
   "id": "ind-cle-under",
@@ -11256,7 +11258,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model projects about 232 points.",
   "risk": "Big gap to the market with no injury check.",
@@ -11283,7 +11285,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Pacers 124, Cavaliers 107"
  },
  {
   "id": "mem-phi-memplus",
@@ -11305,7 +11308,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model has the Grizzlies winning outright (57.6%).",
   "risk": "Edge too big to trust without a cause; check 76ers and Grizzlies injuries.",
@@ -11331,7 +11334,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "76ers 103, Grizzlies 97"
  },
  {
   "id": "mem-phi-over",
@@ -11353,7 +11357,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model leans over in 7 of 8 games tonight, which looks like a model total bias; watch only.",
   "risk": "Model total bias suspected.",
@@ -11380,7 +11384,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "76ers 103, Grizzlies 97"
  },
  {
   "id": "atl-mia-atlplus",
@@ -11402,7 +11407,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model has this a coin flip.",
   "risk": "Thin edge.",
@@ -11428,7 +11433,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Heat 105, Hawks 100"
  },
  {
   "id": "atl-mia-over",
@@ -11450,7 +11456,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model leans over in 7 of 8 games tonight, which looks like a model total bias; watch only.",
   "risk": "Model total bias suspected.",
@@ -11477,7 +11483,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Heat 105, Hawks 100"
  },
  {
   "id": "nyk-chi-over",
@@ -11499,7 +11506,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model leans over in 7 of 8 games tonight, which looks like a model total bias; watch only.",
   "risk": "Model total bias suspected.",
@@ -11526,7 +11533,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Bulls 123, Knicks 117"
  },
  {
   "id": "tor-hou-houml",
@@ -11548,7 +11556,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has the Rockets 74% at home.",
   "risk": "Rockets without VanVleet (rest); Raptors without Barrett and Leonard. Short price; one off night loses it.",
@@ -11574,7 +11582,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-01T22:10:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Rockets 119, Raptors 114"
  },
  {
   "id": "tor-hou-hou65",
@@ -11596,7 +11605,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects Rockets by about 8.5.",
   "risk": "Injuries: Rockets VanVleet out (rest), Crawford doubtful; Raptors Barrett and Leonard out, Graves questionable.",
@@ -11622,7 +11631,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-01T22:10:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Rockets 119, Raptors 114"
  },
  {
   "id": "tor-hou-over",
@@ -11644,7 +11654,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model leans over in 7 of 8 games tonight, which looks like a model total bias; watch only.",
   "risk": "Injuries: Rockets VanVleet out (rest), Crawford doubtful; Raptors Barrett and Leonard out, Graves questionable.",
@@ -11671,7 +11681,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T22:10:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Rockets 119, Raptors 114"
  },
  {
   "id": "lac-phx-over",
@@ -11693,7 +11704,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model leans over in 7 of 8 games tonight, which looks like a model total bias; watch only.",
   "risk": "Model total bias suspected.",
@@ -11720,7 +11731,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Clippers 104, Suns 94"
  },
  {
   "id": "uta-gsw-gswml",
@@ -11742,7 +11754,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model has the Warriors 65% at home.",
   "risk": "Thin edge at a short price.",
@@ -11768,7 +11780,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Jazz 114, Warriors 110"
  },
  {
   "id": "uta-gsw-over",
@@ -11790,7 +11803,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model leans over in 7 of 8 games tonight, which looks like a model total bias; watch only.",
   "risk": "Model total bias suspected.",
@@ -11817,7 +11830,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Jazz 114, Warriors 110"
  },
  {
   "id": "min-por-minplus",
@@ -11839,7 +11853,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has this near a coin flip.",
   "risk": "Injury report not checked yet.",
@@ -11865,7 +11879,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Timberwolves 113, Trail Blazers 104"
  },
  {
   "id": "min-por-over",
@@ -11887,7 +11902,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model leans over in 7 of 8 games tonight, which looks like a model total bias; watch only.",
   "risk": "Model total bias suspected.",
@@ -11914,7 +11929,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-01T12:20:00Z"
+  "updated": "2026-12-02T15:10:00Z",
+  "final": "Timberwolves 113, Trail Blazers 104"
  },
  {
   "id": "den-phi-phiplus",
