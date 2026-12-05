@@ -13646,7 +13646,7 @@
   "stats": [],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "jax-chi-jaxplus",
@@ -13686,7 +13686,7 @@
   "stats": [],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "jax-chi-jaxml",
@@ -13726,7 +13726,7 @@
   "stats": [],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "jax-chi-over",
@@ -13766,7 +13766,7 @@
   "stats": [],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "gb-no-noplus",
@@ -13806,35 +13806,35 @@
   "stats": [],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "det-atl-detml",
   "day": "2026-12-06",
-  "tier": "best",
+  "tier": "likely",
   "confidence": "Medium",
   "sport": "NFL",
   "game": "Lions @ Falcons",
   "start": "2026-12-06T12:00:00-06:00",
   "pick": "Lions ML",
   "odds_at_pick": -264,
-  "odds_now": -247,
-  "move": "favor",
-  "my_pct": 72.7,
-  "book_pct": 68.4,
-  "edge": 4.3,
-  "stake": 6.59,
-  "to_win": 2.67,
+  "odds_now": -317,
+  "move": "against",
+  "my_pct": 75.0,
+  "book_pct": 72.9,
+  "edge": 2.1,
+  "stake": 0,
+  "to_win": 0,
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
   "result": "",
   "legs": "",
-  "why": "Model has the Lions 77% (by about 8). Heavy favorite: $3.51 wins $1.33.",
+  "why": "Dropped: line moved to Lions -317 (spread -6.5), past the -275 limit, and the edge shrank to about 2 points. Bet again only if it comes back to -275 or better. Model has the Lions 77% (by about 8). Heavy favorite: $3.51 wins $1.33.",
   "risk": "Short price. Lions RB Pacheco doubtful; Falcons WRs Branch and Dotson questionable.",
-  "bet_rule": "Staked: win-rate rule. Lions ML at -275 or better.",
+  "bet_rule": "Watch only: price too short for a positive stake. Lions ML at -275 or better.",
   "basis": "lookup.py nfl Falcons Lions: model 77.0%. Blend 0.5/0.5. ScoresAndOdds Week 13 line (read directly).",
-  "timing": "Bet now: no QB on either injury report; line moved to -247",
+  "timing": "Pass: line -317 is past the -275 limit",
   "live": {
    "lg": "football/nfl",
    "home": "Falcons",
@@ -13846,7 +13846,11 @@
   "stats": [],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z",
+  "dropped": true,
+  "dropped_from": "best",
+  "was_edge": 4.3,
+  "dropped_at": "2026-12-05T12:10:00Z"
  },
  {
   "id": "det-atl-det55",
@@ -13886,7 +13890,7 @@
   "stats": [],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "det-atl-under",
@@ -13926,7 +13930,7 @@
   "stats": [],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "cin-cle-over",
@@ -13966,7 +13970,7 @@
   "stats": [],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "was-ten-over",
@@ -14006,7 +14010,7 @@
   "stats": [],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "mia-den-miaplus",
@@ -14046,7 +14050,7 @@
   "stats": [],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "mia-den-over",
@@ -14086,7 +14090,7 @@
   "stats": [],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "phi-ari-over",
@@ -14126,7 +14130,7 @@
   "stats": [],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "buf-ne-neplus",
@@ -14166,7 +14170,7 @@
   "stats": [],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "buf-ne-over",
@@ -14206,7 +14210,7 @@
   "stats": [],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-04T13:20:00Z"
+  "updated": "2026-12-05T12:10:00Z"
  },
  {
   "id": "was-mia-over",
