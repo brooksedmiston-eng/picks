@@ -14423,13 +14423,13 @@
   "stake": 0,
   "to_win": 0,
   "confidence": "",
-  "why": "Week 14 lines read (ScoresAndOdds stored copy); see watch rows",
+  "why": "Week 14 lines re-read Dec 10 (stored copy); see watch rows",
   "risk": "",
   "bet_rule": "",
   "legs": "",
   "basis": "",
   "result": "",
-  "updated": "2026-12-09T12:20:00Z"
+  "updated": "2026-12-10T12:25:00Z"
  },
  {
   "id": "scan-2026-12-10-ncaaf",
@@ -14463,7 +14463,7 @@
   "sport": "NBA",
   "game": "",
   "start": "2026-12-05",
-  "pick": "wait",
+  "pick": "scanned",
   "odds_at_pick": "",
   "odds_now": "",
   "move": "none",
@@ -14473,13 +14473,13 @@
   "stake": 0,
   "to_win": 0,
   "confidence": "",
-  "why": "lines not posted",
+  "why": "13 games read (ScoresAndOdds stored copy); NBA stays watch-only until the model over-lean is tested. Top model gaps: Pistons +5.5, Trail Blazers +1.5, Pelicans-Nets under.",
   "risk": "",
   "bet_rule": "",
   "legs": "",
   "basis": "",
   "result": "",
-  "updated": "2026-12-07T02:10:00Z"
+  "updated": "2026-12-10T12:25:00Z"
  },
  {
   "id": "scan-2026-12-10-ncaab",
@@ -15098,13 +15098,13 @@
   "stake": 0,
   "to_win": 0,
   "confidence": "",
-  "why": "Week 14 lines read (ScoresAndOdds stored copy); see watch rows",
+  "why": "Week 14 lines re-read Dec 10 (stored copy); see watch rows",
   "risk": "",
   "bet_rule": "",
   "legs": "",
   "basis": "",
   "result": "",
-  "updated": "2026-12-09T12:20:00Z"
+  "updated": "2026-12-10T12:25:00Z"
  },
  {
   "id": "scan-2026-12-13-ncaaf",
@@ -15541,7 +15541,7 @@
   "start": "2026-12-10T19:15:00-06:00",
   "pick": "Patriots +4.5",
   "odds_at_pick": -101,
-  "odds_now": -101,
+  "odds_now": -104,
   "move": "none",
   "my_pct": 58.0,
   "book_pct": 48.0,
@@ -15554,7 +15554,7 @@
   "result": "",
   "legs": "",
   "why": "Model has this near even (Vikings by about 1).",
-  "risk": "Short week; injury reports not checked. Model gap is 8+ points; watch only.",
+  "risk": "Short week; injury reports not checked. Model gap is 8+ points; watch only. Dec 10: Patriots QB Drake Maye was listed Out (ankle) as of Nov 17 on ScoresAndOdds; confirm his status before betting.",
   "bet_rule": "Watch only: injury news not verified. Patriots +4.5 at -110 or better; not below +4.",
   "basis": "lookup.py nfl NE MIN: model 68.1%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 9 10 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -15577,7 +15577,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-09T12:20:00Z"
+  "updated": "2026-12-10T12:25:00Z"
  },
  {
   "id": "ind-phi-over",
@@ -15589,7 +15589,7 @@
   "start": "2026-12-13T15:25:00-06:00",
   "pick": "Over 41.5",
   "odds_at_pick": -109,
-  "odds_now": -109,
+  "odds_now": -115,
   "move": "none",
   "my_pct": 58.5,
   "book_pct": 49.9,
@@ -15602,7 +15602,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects about 47 points.",
-  "risk": "Weather and injuries not checked. Model gap is 8+ points; watch only.",
+  "risk": "Weather and injuries not checked. Model gap is 8+ points; watch only. Dec 10: Price moved to -115, worse than the -110 bet rule. Eagles TE Goedert and RB Bigsby doubtful.",
   "bet_rule": "Watch only: injury news not verified. Over 41.5 at -110 or better; not above 43.",
   "basis": "lookup.py nfl PHI IND: model 67.1%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 9 10 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -15625,7 +15625,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-09T12:20:00Z"
+  "updated": "2026-12-10T12:25:00Z"
  },
  {
   "id": "lac-lv-over",
@@ -15637,7 +15637,7 @@
   "start": "2026-12-13T15:05:00-06:00",
   "pick": "Over 43.5",
   "odds_at_pick": -110,
-  "odds_now": -110,
+  "odds_now": 100,
   "move": "none",
   "my_pct": 56.7,
   "book_pct": 50.0,
@@ -15650,7 +15650,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects about 48 points.",
-  "risk": "Injuries not checked.",
+  "risk": "Injuries not checked. Dec 10: Raiders TE Brock Bowers questionable (ankle).",
   "bet_rule": "Watch only: below the win-rate bar. Over 43.5 at -110 or better; not above 45.",
   "basis": "lookup.py nfl LV LAC: model 63.4%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 9 10 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -15673,7 +15673,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-09T12:20:00Z"
+  "updated": "2026-12-10T12:25:00Z"
  },
  {
   "id": "no-car-over",
@@ -15685,7 +15685,7 @@
   "start": "2026-12-13T12:00:00-06:00",
   "pick": "Over 45.5",
   "odds_at_pick": -120,
-  "odds_now": -120,
+  "odds_now": -113,
   "move": "none",
   "my_pct": 56.8,
   "book_pct": 52.2,
@@ -15698,7 +15698,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects about 49 points.",
-  "risk": "Price is -120; weather not checked.",
+  "risk": "Price is -120; weather not checked. Dec 10: Saints QB Tyler Shough out (shoulder).",
   "bet_rule": "Watch only: below the win-rate bar. Over 45.5 at -120 or better; not above 46.5.",
   "basis": "lookup.py nfl CAR NO: model 61.3%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 9 10 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -15721,7 +15721,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-09T12:20:00Z"
+  "updated": "2026-12-10T12:25:00Z"
  },
  {
   "id": "den-nyj-over",
@@ -15769,7 +15769,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-09T12:20:00Z"
+  "updated": "2026-12-10T12:25:00Z"
  },
  {
   "id": "chi-mia-miaplus",
@@ -15781,7 +15781,7 @@
   "start": "2026-12-13T12:00:00-06:00",
   "pick": "Dolphins +16.5",
   "odds_at_pick": -103,
-  "odds_now": -103,
+  "odds_now": -109,
   "move": "none",
   "my_pct": 56.0,
   "book_pct": 48.5,
@@ -15794,7 +15794,7 @@
   "result": "",
   "legs": "",
   "why": "Model has the Bears by about 13, not 16.5.",
-  "risk": "Huge spread; the market may know something the model does not.",
+  "risk": "Huge spread; the market may know something the model does not. Dec 10: Line is now +15.5, at the edge of the bet rule. Dolphins QB Malik Willis doubtful (groin).",
   "bet_rule": "Watch only: below the win-rate bar. Dolphins +16.5 at -110 or better; not below +15.5.",
   "basis": "lookup.py nfl MIA CHI: model 63.4%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 9 10 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -15817,7 +15817,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-09T12:20:00Z"
+  "updated": "2026-12-10T12:25:00Z"
  },
  {
   "id": "ten-det-det75",
@@ -15829,7 +15829,7 @@
   "start": "2026-12-13T12:00:00-06:00",
   "pick": "Lions -7.5",
   "odds_at_pick": -115,
-  "odds_now": -115,
+  "odds_now": -111,
   "move": "none",
   "my_pct": 60.8,
   "book_pct": 51.2,
@@ -15841,7 +15841,7 @@
   "pm_note": "not checked this run",
   "result": "",
   "legs": "",
-  "why": "Model has the Lions by about 13.",
+  "why": "Dropped: line moved to Lions -9.5, past the -8 limit (model edge at -9.5 is 6.9). Model has the Lions by about 13.",
   "risk": "Injuries not checked. Model gap is 8+ points; watch only.",
   "bet_rule": "Watch only: injury news not verified. Lions -7.5 at -115 or better; not past -8.",
   "basis": "lookup.py nfl DET TEN: model 70.4%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 9 10 UTC).",
@@ -15865,6 +15865,106 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-09T12:20:00Z"
+  "updated": "2026-12-10T12:25:00Z",
+  "dropped": true,
+  "dropped_from": "likely",
+  "was_edge": 9.6,
+  "dropped_at": "2026-12-10T12:25:00Z"
+ },
+ {
+  "id": "den-nyj-den3",
+  "day": "2026-12-13",
+  "tier": "likely",
+  "confidence": "Medium",
+  "sport": "NFL",
+  "game": "Broncos @ Jets",
+  "start": "2026-12-13T12:00:00-06:00",
+  "pick": "Broncos -3",
+  "odds_at_pick": -104,
+  "odds_now": -104,
+  "move": "none",
+  "my_pct": 57.9,
+  "book_pct": 48.8,
+  "edge": 9.1,
+  "stake": 0,
+  "to_win": 0,
+  "kalshi_pct": null,
+  "poly_pct": null,
+  "pm_note": "not checked this run",
+  "result": "",
+  "legs": "",
+  "why": "Model has the Broncos by about 7.",
+  "risk": "Road favorite; Jets WR Omar Cooper questionable. Model gap is 8+ points; watch only.",
+  "bet_rule": "Watch only: injury news not verified. Broncos -3 at -110 or better; not past -3.5.",
+  "basis": "lookup.py nfl NYJ DEN: model 67.0%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 10 10:47 UTC).",
+  "timing": "Wait: check injury reports closer to kickoff",
+  "live": {
+   "lg": "football/nfl",
+   "home": "Jets",
+   "away": "Broncos",
+   "mkt": "spread",
+   "side": "away",
+   "line": -3
+  },
+  "stats": [
+   "DEN 9-3 (away 3-3), last 5 4-1 (+6.4 margin)",
+   "NYJ 4-8 (home 1-4), last 5 2-3 (-6.6 margin)",
+   "Net rating: NYJ -5.2 (27th of 32), DEN +3.6 (9th)",
+   "Scoring per game: NYJ 20.3 for / 24.2 against, DEN 23.5 / 20.6",
+   "ATS: NYJ 6-5-1, DEN 9-3-0; Over/Under: NYJ 5-7-0, DEN 6-6-0",
+   "Season margins say DEN by +1.4; the pick needs better than +3.0",
+   "Stats lean: mixed (2 for, 1 against)"
+  ],
+  "unverified": true,
+  "watch_top2": true,
+  "updated": "2026-12-10T12:25:00Z"
+ },
+ {
+  "id": "tb-bal-tbplus",
+  "day": "2026-12-13",
+  "tier": "likely",
+  "confidence": "Medium",
+  "sport": "NFL",
+  "game": "Buccaneers @ Ravens",
+  "start": "2026-12-13T12:00:00-06:00",
+  "pick": "Buccaneers +2.5",
+  "odds_at_pick": -111,
+  "odds_now": -111,
+  "move": "none",
+  "my_pct": 58.7,
+  "book_pct": 50.3,
+  "edge": 8.4,
+  "stake": 0,
+  "to_win": 0,
+  "kalshi_pct": null,
+  "poly_pct": null,
+  "pm_note": "not checked this run",
+  "result": "",
+  "legs": "",
+  "why": "Model has the Buccaneers winning outright (58%).",
+  "risk": "Injury reports not checked for these two teams. Model gap is 8+ points; watch only.",
+  "bet_rule": "Watch only: injury news not verified. Buccaneers +2.5 at -110 or better; not below +2.",
+  "basis": "lookup.py nfl BAL TB: model 67.1%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 10 10:47 UTC).",
+  "timing": "Wait: check injury reports closer to kickoff",
+  "live": {
+   "lg": "football/nfl",
+   "home": "Ravens",
+   "away": "Buccaneers",
+   "mkt": "spread",
+   "side": "away",
+   "line": 2.5
+  },
+  "stats": [
+   "TB 4-8 (away 2-3), last 5 2-3 (-1.4 margin)",
+   "BAL 4-8 (home 1-4), last 5 0-5 (-11.4 margin)",
+   "Net rating: BAL -3.7 (22nd of 32), TB -0.3 (16th)",
+   "Scoring per game: BAL 22.1 for / 26.7 against, TB 21.9 / 21.6",
+   "ATS: BAL 4-7-1, TB 5-6-1; Over/Under: BAL 8-4-0, TB 7-5-0",
+   "Season margins say TB by +0.5; the pick needs better than -2.5",
+   "Stats lean: supports (3 for, 0 against)"
+  ],
+  "unverified": true,
+  "watch_top2": true,
+  "updated": "2026-12-10T12:25:00Z"
  }
 ]
