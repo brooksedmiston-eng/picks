@@ -14888,7 +14888,7 @@
   "sport": "NCAAF",
   "game": "",
   "start": "2026-12-05",
-  "pick": "wait",
+  "pick": "scanned",
   "odds_at_pick": "",
   "odds_now": "",
   "move": "none",
@@ -14898,13 +14898,13 @@
   "stake": 0,
   "to_win": 0,
   "confidence": "",
-  "why": "lines not posted",
+  "why": "Only Army-Navy posted (Navy -2.5, total 37.5). Model projects 53 points and Army by 6, which does not fit how these two teams play; no pick.",
   "risk": "",
   "bet_rule": "",
   "legs": "",
   "basis": "",
   "result": "",
-  "updated": "2026-12-07T02:10:00Z"
+  "updated": "2026-12-10T14:10:00Z"
  },
  {
   "id": "scan-2026-12-12-nba",
@@ -15577,7 +15577,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-10T12:25:00Z"
+  "updated": "2026-12-10T14:10:00Z"
  },
  {
   "id": "ind-phi-over",
@@ -15625,7 +15625,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-10T12:25:00Z"
+  "updated": "2026-12-10T14:10:00Z"
  },
  {
   "id": "lac-lv-over",
@@ -15673,7 +15673,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-10T12:25:00Z"
+  "updated": "2026-12-10T14:10:00Z"
  },
  {
   "id": "no-car-over",
@@ -15721,7 +15721,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-10T12:25:00Z"
+  "updated": "2026-12-10T14:10:00Z"
  },
  {
   "id": "den-nyj-over",
@@ -15769,7 +15769,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-10T12:25:00Z"
+  "updated": "2026-12-10T14:10:00Z"
  },
  {
   "id": "chi-mia-miaplus",
@@ -15817,7 +15817,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-10T12:25:00Z"
+  "updated": "2026-12-10T14:10:00Z"
  },
  {
   "id": "ten-det-det75",
@@ -15865,7 +15865,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-10T12:25:00Z",
+  "updated": "2026-12-10T14:10:00Z",
   "dropped": true,
   "dropped_from": "likely",
   "was_edge": 9.6,
@@ -15917,7 +15917,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-10T12:25:00Z"
+  "updated": "2026-12-10T14:10:00Z"
  },
  {
   "id": "tb-bal-tbplus",
@@ -15965,6 +15965,6 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-10T12:25:00Z"
+  "updated": "2026-12-10T14:10:00Z"
  }
 ]
