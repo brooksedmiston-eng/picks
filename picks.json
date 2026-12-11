@@ -15589,7 +15589,7 @@
   "start": "2026-12-13T15:25:00-06:00",
   "pick": "Over 41.5",
   "odds_at_pick": -109,
-  "odds_now": -115,
+  "odds_now": -106,
   "move": "none",
   "my_pct": 58.5,
   "book_pct": 49.9,
@@ -15602,7 +15602,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects about 47 points.",
-  "risk": "Weather and injuries not checked. Model gap is 8+ points; watch only. Dec 10: Price moved to -115, worse than the -110 bet rule. Eagles TE Goedert and RB Bigsby doubtful.",
+  "risk": "Weather and injuries not checked. Model gap is 8+ points; watch only. Dec 10: Price moved to -115, worse than the -110 bet rule. Eagles TE Goedert and RB Bigsby doubtful. Dec 11: Line moved to Over 42.5 (-106) from 41.5. Colts TEs Mallory out, Ogletree doubtful.",
   "bet_rule": "Watch only: injury news not verified. Over 41.5 at -110 or better; not above 43.",
   "basis": "lookup.py nfl PHI IND: model 67.1%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 9 10 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -15625,7 +15625,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-11T12:15:00Z"
+  "updated": "2026-12-11T21:10:00Z"
  },
  {
   "id": "lac-lv-over",
@@ -15637,7 +15637,7 @@
   "start": "2026-12-13T15:05:00-06:00",
   "pick": "Over 43.5",
   "odds_at_pick": -110,
-  "odds_now": 100,
+  "odds_now": -104,
   "move": "none",
   "my_pct": 56.7,
   "book_pct": 50.0,
@@ -15673,7 +15673,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-11T12:15:00Z"
+  "updated": "2026-12-11T21:10:00Z"
  },
  {
   "id": "no-car-over",
@@ -15685,7 +15685,7 @@
   "start": "2026-12-13T12:00:00-06:00",
   "pick": "Over 45.5",
   "odds_at_pick": -120,
-  "odds_now": -113,
+  "odds_now": -107,
   "move": "none",
   "my_pct": 56.8,
   "book_pct": 52.2,
@@ -15698,7 +15698,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects about 49 points.",
-  "risk": "Price is -120; weather not checked. Dec 10: Saints QB Tyler Shough out (shoulder).",
+  "risk": "Price is -120; weather not checked. Dec 10: Saints QB Tyler Shough out (shoulder). Dec 11: Panthers TEs Franks and Waller questionable.",
   "bet_rule": "Watch only: below the win-rate bar. Over 45.5 at -120 or better; not above 46.5.",
   "basis": "lookup.py nfl CAR NO: model 61.3%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 9 10 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -15721,7 +15721,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-11T12:15:00Z"
+  "updated": "2026-12-11T21:10:00Z"
  },
  {
   "id": "den-nyj-over",
@@ -15769,7 +15769,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-11T12:15:00Z"
+  "updated": "2026-12-11T21:10:00Z"
  },
  {
   "id": "chi-mia-miaplus",
@@ -15794,7 +15794,7 @@
   "result": "",
   "legs": "",
   "why": "Model has the Bears by about 13, not 16.5.",
-  "risk": "Huge spread; the market may know something the model does not. Dec 10: Line is now +15.5, at the edge of the bet rule. Dolphins QB Malik Willis doubtful (groin).",
+  "risk": "Huge spread; the market may know something the model does not. Dec 10: Line is now +15.5, at the edge of the bet rule. Dolphins QB Malik Willis doubtful (groin). Dec 11: Dolphins RB Ollie Gordon doubtful.",
   "bet_rule": "Watch only: below the win-rate bar. Dolphins +16.5 at -110 or better; not below +15.5.",
   "basis": "lookup.py nfl MIA CHI: model 63.4%. Blend 0.5/0.5. ScoresAndOdds Week 14 line (stored copy, Dec 9 10 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -15817,7 +15817,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-11T12:15:00Z"
+  "updated": "2026-12-11T21:10:00Z"
  },
  {
   "id": "ten-det-det75",
@@ -15865,7 +15865,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-11T12:15:00Z",
+  "updated": "2026-12-11T21:10:00Z",
   "dropped": true,
   "dropped_from": "likely",
   "was_edge": 9.6,
@@ -15881,7 +15881,7 @@
   "start": "2026-12-13T12:00:00-06:00",
   "pick": "Broncos -3",
   "odds_at_pick": -104,
-  "odds_now": -104,
+  "odds_now": -105,
   "move": "none",
   "my_pct": 57.9,
   "book_pct": 48.8,
@@ -15917,7 +15917,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-11T12:15:00Z"
+  "updated": "2026-12-11T21:10:00Z"
  },
  {
   "id": "tb-bal-tbplus",
@@ -15929,7 +15929,7 @@
   "start": "2026-12-13T12:00:00-06:00",
   "pick": "Buccaneers +2.5",
   "odds_at_pick": -111,
-  "odds_now": -111,
+  "odds_now": -107,
   "move": "none",
   "my_pct": 58.7,
   "book_pct": 50.3,
@@ -15965,6 +15965,6 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-11T12:15:00Z"
+  "updated": "2026-12-11T21:10:00Z"
  }
 ]
