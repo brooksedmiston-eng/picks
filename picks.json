@@ -14913,7 +14913,7 @@
   "sport": "NBA",
   "game": "",
   "start": "2026-12-05",
-  "pick": "wait",
+  "pick": "scanned",
   "odds_at_pick": "",
   "odds_now": "",
   "move": "none",
@@ -14923,13 +14923,13 @@
   "stake": 0,
   "to_win": 0,
   "confidence": "",
-  "why": "lines not posted",
+  "why": "8 games read (ScoresAndOdds stored copy, date not confirmed by page). NBA stays watch-only; biggest model gaps: Timberwolves-Suns over, Nuggets-Jazz under, Knicks +2.5. None staked.",
   "risk": "",
   "bet_rule": "",
   "legs": "",
   "basis": "",
   "result": "",
-  "updated": "2026-12-07T02:10:00Z"
+  "updated": "2026-12-12T12:15:00Z"
  },
  {
   "id": "scan-2026-12-12-ncaab",
@@ -15625,7 +15625,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-11T21:10:00Z"
+  "updated": "2026-12-12T12:15:00Z"
  },
  {
   "id": "lac-lv-over",
@@ -15673,7 +15673,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-11T21:10:00Z"
+  "updated": "2026-12-12T12:15:00Z"
  },
  {
   "id": "no-car-over",
@@ -15721,7 +15721,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-11T21:10:00Z"
+  "updated": "2026-12-12T12:15:00Z"
  },
  {
   "id": "den-nyj-over",
@@ -15769,7 +15769,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-11T21:10:00Z"
+  "updated": "2026-12-12T12:15:00Z"
  },
  {
   "id": "chi-mia-miaplus",
@@ -15817,7 +15817,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-11T21:10:00Z"
+  "updated": "2026-12-12T12:15:00Z"
  },
  {
   "id": "ten-det-det75",
@@ -15865,7 +15865,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-11T21:10:00Z",
+  "updated": "2026-12-12T12:15:00Z",
   "dropped": true,
   "dropped_from": "likely",
   "was_edge": 9.6,
@@ -15917,7 +15917,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-11T21:10:00Z"
+  "updated": "2026-12-12T12:15:00Z"
  },
  {
   "id": "tb-bal-tbplus",
@@ -15965,6 +15965,6 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-11T21:10:00Z"
+  "updated": "2026-12-12T12:15:00Z"
  }
 ]
