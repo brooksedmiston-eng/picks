@@ -15743,7 +15743,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model projects about 45 points.",
   "risk": "December game in New Jersey; weather not checked.",
@@ -15769,7 +15769,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-13T12:15:00Z"
+  "updated": "2026-12-14T00:20:00Z",
+  "final": "Final: Broncos 24, Jets 22 (46 points)."
  },
  {
   "id": "chi-mia-miaplus",
@@ -15891,7 +15892,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model has the Broncos by about 7.",
   "risk": "Road favorite; Jets WR Omar Cooper questionable. Model gap is 8+ points; watch only.",
@@ -15917,7 +15918,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-13T12:15:00Z"
+  "updated": "2026-12-14T00:20:00Z",
+  "final": "Final: Broncos 24, Jets 22 (won by 2, not 3)."
  },
  {
   "id": "tb-bal-tbplus",
@@ -15939,7 +15941,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has the Buccaneers winning outright (58%).",
   "risk": "Injury reports not checked for these two teams. Model gap is 8+ points; watch only. Dec 13: Ravens WR Bateman doubtful.",
@@ -15965,6 +15967,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-13T12:15:00Z"
+  "updated": "2026-12-14T00:20:00Z",
+  "final": "Final: Buccaneers 33, Ravens 32."
  }
 ]
