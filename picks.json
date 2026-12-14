@@ -15599,7 +15599,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects about 47 points.",
   "risk": "Weather and injuries not checked. Model gap is 8+ points; watch only. Dec 13: Total 42.5 (-106). Colts RB McGowan and TE Mallory out; Eagles TE Goedert out.",
@@ -15625,7 +15625,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-13T12:15:00Z"
+  "updated": "2026-12-14T00:15:00Z"
  },
  {
   "id": "lac-lv-over",
@@ -15695,7 +15695,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model projects about 49 points.",
   "risk": "Price is -120; weather not checked. Dec 13: Saints RB Donaldson out; QB Shough out.",
@@ -15721,7 +15721,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-13T12:15:00Z"
+  "updated": "2026-12-14T00:15:00Z"
  },
  {
   "id": "den-nyj-over",
@@ -15791,7 +15791,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has the Bears by about 13, not 16.5.",
   "risk": "Huge spread; the market may know something the model does not. Dec 13: Line back to Dolphins +16.5 (-101). Dolphins QB Malik Willis now Out (groin); RB Gordon doubtful.",
@@ -15817,7 +15817,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-13T12:15:00Z"
+  "updated": "2026-12-14T00:15:00Z"
  },
  {
   "id": "ten-det-det75",
@@ -15839,7 +15839,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Dropped: line moved to Lions -9.5, past the -8 limit (model edge at -9.5 is 6.9). Model has the Lions by about 13.",
   "risk": "Injuries not checked. Model gap is 8+ points; watch only.",
@@ -15865,7 +15865,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-13T12:15:00Z",
+  "updated": "2026-12-14T00:15:00Z",
   "dropped": true,
   "dropped_from": "likely",
   "was_edge": 9.6,
