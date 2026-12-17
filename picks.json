@@ -16013,13 +16013,13 @@
   "stake": 0,
   "to_win": 0,
   "confidence": "",
-  "why": "Week 15 lines read Dec 16 (stored copy, 11 of 16 games readable); see watch rows. QBs out: Willis (MIA), Maye (NE), Shough (NO), Watson (CLE), Penix (ATL).",
+  "why": "Week 15 lines re-read Dec 17 (12 of 16 games readable; Jets-Cardinals partial). See watch rows; two dropped on line moves.",
   "risk": "",
   "bet_rule": "",
   "legs": "",
   "basis": "",
   "result": "",
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "sf-lac-under",
@@ -16031,11 +16031,11 @@
   "start": "2026-12-17T19:15:00-06:00",
   "pick": "Under 50.5",
   "odds_at_pick": -110,
-  "odds_now": -110,
-  "move": "none",
-  "my_pct": 53.5,
-  "book_pct": 50.1,
-  "edge": 3.4,
+  "odds_now": -106,
+  "move": "favor",
+  "my_pct": 53.0,
+  "book_pct": 49.1,
+  "edge": 3.9,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -16067,7 +16067,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "sea-phi-sea115",
@@ -16092,7 +16092,7 @@
   "result": "",
   "legs": "",
   "why": "Model has Seattle by about 13.",
-  "risk": "Big road number; Eagles TE Goedert out.",
+  "risk": "Big road number; Eagles TE Goedert out. Dec 17: Eagles TE Goedert doubtful.",
   "bet_rule": "Watch only: below the win-rate bar. Seahawks -11.5 at -110 or better; not past -12.",
   "basis": "lookup.py nfl PHI SEA: model 54.7%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16115,7 +16115,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "sea-phi-under",
@@ -16127,7 +16127,7 @@
   "start": "2026-12-20T12:00:00-06:00",
   "pick": "Under 39.5",
   "odds_at_pick": -113,
-  "odds_now": -113,
+  "odds_now": -105,
   "move": "none",
   "my_pct": 53.1,
   "book_pct": 50.8,
@@ -16139,7 +16139,7 @@
   "pm_note": "not checked this run",
   "result": "",
   "legs": "",
-  "why": "Model projects 38 total.",
+  "why": "Dropped: total fell to 38.5, below the 39 limit (model edge at 38.5 is 1.6). Model projects 38 total.",
   "risk": "Low total already.",
   "bet_rule": "Watch only: below the win-rate bar. Under 39.5 at -115 or better; not below 39.",
   "basis": "lookup.py nfl PHI SEA: model 55.4%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
@@ -16163,7 +16163,11 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z",
+  "dropped": true,
+  "dropped_from": "likely",
+  "was_edge": 2.3,
+  "dropped_at": "2026-12-17T12:30:00Z"
  },
  {
   "id": "chi-buf-under",
@@ -16175,11 +16179,11 @@
   "start": "2026-12-20T12:00:00-06:00",
   "pick": "Under 56.5",
   "odds_at_pick": -107,
-  "odds_now": -107,
-  "move": "none",
-  "my_pct": 54.6,
-  "book_pct": 49.5,
-  "edge": 5.1,
+  "odds_now": -102,
+  "move": "favor",
+  "my_pct": 54.0,
+  "book_pct": 48.4,
+  "edge": 5.6,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -16188,7 +16192,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects 53 total.",
-  "risk": "Two strong offenses; weather not checked.",
+  "risk": "Two strong offenses; weather not checked. Dec 17: Bears RB Swift questionable.",
   "bet_rule": "Watch only: below the win-rate bar. Under 56.5 at -115 or better; not below 55.5.",
   "basis": "lookup.py nfl BUF CHI: model 59.7%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16211,7 +16215,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "atl-was-atlplus",
@@ -16259,7 +16263,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "atl-was-over",
@@ -16284,7 +16288,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects 43 total.",
-  "risk": "Falcons QB Penix out.",
+  "risk": "Falcons QB Penix out. Dec 17: Commanders WR Dyami Brown out.",
   "bet_rule": "Watch only: below the win-rate bar. Over 41.5 at -115 or better; not past 42.5.",
   "basis": "lookup.py nfl WAS ATL: model 55.1%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16307,7 +16311,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "mia-gb-miaplus",
@@ -16332,7 +16336,7 @@
   "result": "",
   "legs": "",
   "why": "Model has Green Bay by about 10.",
-  "risk": "Dolphins QB Malik Willis out (groin); model may not fully price the backup.",
+  "risk": "Dolphins QB Malik Willis out (groin); model may not fully price the backup. Dec 17: Dolphins QB Malik Willis upgraded to questionable.",
   "bet_rule": "Watch only: below the win-rate bar. Dolphins +13.5 at -115 or better; not below +13.",
   "basis": "lookup.py nfl GB MIA: model 62.9%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16355,7 +16359,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "mia-gb-over",
@@ -16380,7 +16384,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects 44 total.",
-  "risk": "Dolphins QB Willis out.",
+  "risk": "Dolphins QB Willis out. Dec 17: Willis questionable.",
   "bet_rule": "Watch only: below the win-rate bar. Over 42.5 at -115 or better; not past 43.5.",
   "basis": "lookup.py nfl GB MIA: model 55.3%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16403,7 +16407,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "cle-nyg-cleplus",
@@ -16415,11 +16419,11 @@
   "start": "2026-12-20T12:00:00-06:00",
   "pick": "Browns +3",
   "odds_at_pick": -120,
-  "odds_now": -120,
-  "move": "none",
-  "my_pct": 55.9,
-  "book_pct": 52.2,
-  "edge": 3.7,
+  "odds_now": -121,
+  "move": "against",
+  "my_pct": 56.0,
+  "book_pct": 52.4,
+  "edge": 3.6,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -16428,7 +16432,7 @@
   "result": "",
   "legs": "",
   "why": "Model has this about even.",
-  "risk": "Browns QB Watson out; price is -120.",
+  "risk": "Browns QB Watson out; price is -120. Dec 17: Price is -121, one cent past the -120 limit; wait for -120 or better.",
   "bet_rule": "Watch only: below the win-rate bar. Browns +3 at -120 or better; not below +2.5.",
   "basis": "lookup.py nfl NYG CLE: model 59.5%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16451,7 +16455,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "jax-hou-jaxplus",
@@ -16461,13 +16465,13 @@
   "sport": "NFL",
   "game": "Jaguars @ Texans",
   "start": "2026-12-20T12:00:00-06:00",
-  "pick": "Jaguars +3.5",
+  "pick": "Jaguars +3",
   "odds_at_pick": -120,
-  "odds_now": -120,
-  "move": "none",
-  "my_pct": 62.4,
-  "book_pct": 52.2,
-  "edge": 10.2,
+  "odds_now": -121,
+  "move": "against",
+  "my_pct": 61.7,
+  "book_pct": 52.4,
+  "edge": 9.3,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -16476,7 +16480,7 @@
   "result": "",
   "legs": "",
   "why": "Model has Jacksonville winning outright (61%).",
-  "risk": "Texans RB Montgomery out. Model gap is 8+ points; watch only.",
+  "risk": "Texans RB Montgomery out. Model gap is 8+ points; watch only. Dec 17: Line moved to +3 (at the limit). Jaguars QB Trevor Lawrence questionable.",
   "bet_rule": "Watch only: injury news not verified. Jaguars +3.5 at -120 or better; not below +3.",
   "basis": "lookup.py nfl HOU JAX: model 72.6%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16486,7 +16490,7 @@
    "away": "Jaguars",
    "mkt": "spread",
    "side": "away",
-   "line": 3.5
+   "line": 3
   },
   "stats": [
    "JAX 8-4 (away 3-3), last 5 3-2 (+6.8 margin)",
@@ -16499,7 +16503,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "ind-ten-indplus",
@@ -16511,7 +16515,7 @@
   "start": "2026-12-20T12:00:00-06:00",
   "pick": "Colts +1.5",
   "odds_at_pick": -125,
-  "odds_now": -125,
+  "odds_now": null,
   "move": "none",
   "my_pct": 58.5,
   "book_pct": 53.1,
@@ -16523,7 +16527,7 @@
   "pm_note": "not checked this run",
   "result": "",
   "legs": "",
-  "why": "Model has Indianapolis by about 2.",
+  "why": "Dropped: line flipped to Colts -1.5 (model edge at -1.5 is 1.9, below 2). Model has Indianapolis by about 2.",
   "risk": "Colts are -104 on the moneyline, so the +1.5 price may be off; recheck.",
   "bet_rule": "Watch only: below the win-rate bar. Colts +1.5 at -125 or better; not below +1.",
   "basis": "lookup.py nfl TEN IND: model 63.8%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
@@ -16547,7 +16551,11 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z",
+  "dropped": true,
+  "dropped_from": "likely",
+  "was_edge": 5.4,
+  "dropped_at": "2026-12-17T12:30:00Z"
  },
  {
   "id": "ind-ten-over",
@@ -16557,13 +16565,13 @@
   "sport": "NFL",
   "game": "Colts @ Titans",
   "start": "2026-12-20T12:00:00-06:00",
-  "pick": "Over 47.5",
+  "pick": "Over 48.5",
   "odds_at_pick": -115,
-  "odds_now": -115,
-  "move": "none",
-  "my_pct": 55.0,
-  "book_pct": 51.2,
-  "edge": 3.8,
+  "odds_now": -105,
+  "move": "favor",
+  "my_pct": 52.4,
+  "book_pct": 48.9,
+  "edge": 3.5,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -16572,7 +16580,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects 50 total.",
-  "risk": "Colts RB McGowan out.",
+  "risk": "Colts RB McGowan out. Dec 17: Total moved to 48.5 (at the limit).",
   "bet_rule": "Watch only: below the win-rate bar. Over 47.5 at -115 or better; not past 48.5.",
   "basis": "lookup.py nfl TEN IND: model 58.9%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16582,7 +16590,7 @@
    "away": "Colts",
    "mkt": "total",
    "side": "over",
-   "line": 47.5
+   "line": 48.5
   },
   "stats": [
    "IND 4-9 (away 2-5), last 5 2-3 (-0.4 margin)",
@@ -16595,7 +16603,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "no-tb-over",
@@ -16620,7 +16628,7 @@
   "result": "",
   "legs": "",
   "why": "Model projects 45 total.",
-  "risk": "Saints QB Shough out; Bucs WR Godwin out.",
+  "risk": "Saints QB Shough out; Bucs WR Godwin out. Dec 17: Bucs RB Bucky Irving doubtful.",
   "bet_rule": "Watch only: below the win-rate bar. Over 42.5 at -115 or better; not past 43.5.",
   "basis": "lookup.py nfl TB NO: model 58.6%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16643,7 +16651,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "bal-pit-pit25",
@@ -16691,7 +16699,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "bal-pit-over",
@@ -16701,13 +16709,13 @@
   "sport": "NFL",
   "game": "Ravens @ Steelers",
   "start": "2026-12-20T12:00:00-06:00",
-  "pick": "Over 38.5",
+  "pick": "Over 39.5",
   "odds_at_pick": -116,
-  "odds_now": -116,
-  "move": "none",
-  "my_pct": 59.5,
-  "book_pct": 51.4,
-  "edge": 8.1,
+  "odds_now": -114,
+  "move": "favor",
+  "my_pct": 57.8,
+  "book_pct": 51.0,
+  "edge": 6.8,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -16716,8 +16724,8 @@
   "result": "",
   "legs": "",
   "why": "Model projects 44 total.",
-  "risk": "Very low total; weather not checked. Model gap is 8+ points; watch only.",
-  "bet_rule": "Watch only: injury news not verified. Over 38.5 at -120 or better; not past 40.",
+  "risk": "Very low total; weather not checked. Dec 17: Total moved to 39.5.",
+  "bet_rule": "Watch only: below the win-rate bar. Over 38.5 at -120 or better; not past 40.",
   "basis": "lookup.py nfl PIT BAL: model 67.5%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
   "live": {
@@ -16726,7 +16734,7 @@
    "away": "Ravens",
    "mkt": "total",
    "side": "over",
-   "line": 38.5
+   "line": 39.5
   },
   "stats": [
    "BAL 4-9 (away 3-4), last 5 0-5 (-6.4 margin)",
@@ -16737,9 +16745,9 @@
    "These teams' games average 44.6 total pts; line 38.5",
    "Stats lean: mixed (1 for, 0 against)"
   ],
-  "unverified": true,
+  "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-16T12:30:00Z"
+  "updated": "2026-12-17T12:30:00Z"
  },
  {
   "id": "scan-2026-12-16-nba",
