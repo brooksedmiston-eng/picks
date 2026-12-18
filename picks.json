@@ -16041,7 +16041,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects 48 total.",
   "risk": "Thursday night; start time assumed 7:15 PM CT.",
@@ -16067,7 +16067,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z",
+  "final": "SF 31, LAC 21 (52 total)"
  },
  {
   "id": "sea-phi-sea115",
@@ -16115,7 +16116,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "sea-phi-under",
@@ -16163,7 +16164,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z",
+  "updated": "2026-12-18T05:10:00Z",
   "dropped": true,
   "dropped_from": "likely",
   "was_edge": 2.3,
@@ -16215,7 +16216,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "atl-was-atlplus",
@@ -16263,7 +16264,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "atl-was-over",
@@ -16311,7 +16312,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "mia-gb-miaplus",
@@ -16359,7 +16360,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "mia-gb-over",
@@ -16407,7 +16408,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "cle-nyg-cleplus",
@@ -16455,7 +16456,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "jax-hou-jaxplus",
@@ -16503,7 +16504,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "ind-ten-indplus",
@@ -16551,7 +16552,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z",
+  "updated": "2026-12-18T05:10:00Z",
   "dropped": true,
   "dropped_from": "likely",
   "was_edge": 5.4,
@@ -16603,7 +16604,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "no-tb-over",
@@ -16651,7 +16652,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "bal-pit-pit25",
@@ -16699,7 +16700,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "bal-pit-over",
@@ -16747,7 +16748,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-17T12:30:00Z"
+  "updated": "2026-12-18T05:10:00Z"
  },
  {
   "id": "scan-2026-12-16-nba",
