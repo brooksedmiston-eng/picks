@@ -16116,7 +16116,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "sea-phi-under",
@@ -16164,7 +16164,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z",
+  "updated": "2026-12-19T12:10:00Z",
   "dropped": true,
   "dropped_from": "likely",
   "was_edge": 2.3,
@@ -16180,7 +16180,7 @@
   "start": "2026-12-20T12:00:00-06:00",
   "pick": "Under 56.5",
   "odds_at_pick": -107,
-  "odds_now": -102,
+  "odds_now": -105,
   "move": "favor",
   "my_pct": 54.0,
   "book_pct": 48.4,
@@ -16216,7 +16216,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "atl-was-atlplus",
@@ -16264,7 +16264,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "atl-was-over",
@@ -16312,7 +16312,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "mia-gb-miaplus",
@@ -16360,7 +16360,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "mia-gb-over",
@@ -16372,7 +16372,7 @@
   "start": "2026-12-20T12:00:00-06:00",
   "pick": "Over 42.5",
   "odds_at_pick": -111,
-  "odds_now": -111,
+  "odds_now": -115,
   "move": "none",
   "my_pct": 52.8,
   "book_pct": 50.3,
@@ -16408,7 +16408,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "cle-nyg-cleplus",
@@ -16420,11 +16420,11 @@
   "start": "2026-12-20T12:00:00-06:00",
   "pick": "Browns +3",
   "odds_at_pick": -120,
-  "odds_now": -121,
+  "odds_now": -115,
   "move": "against",
-  "my_pct": 56.0,
-  "book_pct": 52.4,
-  "edge": 3.6,
+  "my_pct": 55.4,
+  "book_pct": 51.2,
+  "edge": 4.2,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -16433,7 +16433,7 @@
   "result": "",
   "legs": "",
   "why": "Model has this about even.",
-  "risk": "Browns QB Watson out; price is -120. Dec 17: Price is -121, one cent past the -120 limit; wait for -120 or better.",
+  "risk": "Browns QB Watson out; price is -120. Dec 17: Price is -121, one cent past the -120 limit; wait for -120 or better. Dec 19 (Dec 18 12:59 UTC copy): price back to -115, inside the -120 limit.",
   "bet_rule": "Watch only: below the win-rate bar. Browns +3 at -120 or better; not below +2.5.",
   "basis": "lookup.py nfl NYG CLE: model 59.5%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16456,7 +16456,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "jax-hou-jaxplus",
@@ -16466,13 +16466,13 @@
   "sport": "NFL",
   "game": "Jaguars @ Texans",
   "start": "2026-12-20T12:00:00-06:00",
-  "pick": "Jaguars +3",
+  "pick": "Jaguars +3.5",
   "odds_at_pick": -120,
-  "odds_now": -121,
+  "odds_now": -120,
   "move": "against",
-  "my_pct": 61.7,
-  "book_pct": 52.4,
-  "edge": 9.3,
+  "my_pct": 62.4,
+  "book_pct": 52.2,
+  "edge": 10.2,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -16481,7 +16481,7 @@
   "result": "",
   "legs": "",
   "why": "Model has Jacksonville winning outright (61%).",
-  "risk": "Texans RB Montgomery out. Model gap is 8+ points; watch only. Dec 17: Line moved to +3 (at the limit). Jaguars QB Trevor Lawrence questionable.",
+  "risk": "Texans RB Montgomery out. Model gap is 8+ points; watch only. Dec 17: Line moved to +3 (at the limit). Jaguars QB Trevor Lawrence questionable. Dec 19 (Dec 18 12:59 UTC copy): line back to +3.5 at -120. Lawrence still questionable.",
   "bet_rule": "Watch only: injury news not verified. Jaguars +3.5 at -120 or better; not below +3.",
   "basis": "lookup.py nfl HOU JAX: model 72.6%. Blend 0.5/0.5. ScoresAndOdds Week 15 line (stored copy, Dec 16 09:59 UTC).",
   "timing": "Wait: check injury reports closer to kickoff",
@@ -16491,7 +16491,7 @@
    "away": "Jaguars",
    "mkt": "spread",
    "side": "away",
-   "line": 3
+   "line": 3.5
   },
   "stats": [
    "JAX 8-4 (away 3-3), last 5 3-2 (+6.8 margin)",
@@ -16504,7 +16504,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "ind-ten-indplus",
@@ -16552,7 +16552,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z",
+  "updated": "2026-12-19T12:10:00Z",
   "dropped": true,
   "dropped_from": "likely",
   "was_edge": 5.4,
@@ -16604,7 +16604,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "no-tb-over",
@@ -16652,7 +16652,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "bal-pit-pit25",
@@ -16700,7 +16700,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "bal-pit-over",
@@ -16748,7 +16748,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-18T05:10:00Z"
+  "updated": "2026-12-19T12:10:00Z"
  },
  {
   "id": "scan-2026-12-16-nba",
