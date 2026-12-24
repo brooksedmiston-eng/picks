@@ -16801,8 +16801,8 @@
   "start": "2026-12-24T19:15:00-06:00",
   "pick": "Over 36.5",
   "odds_at_pick": -108,
-  "odds_now": -108,
-  "move": "none",
+  "odds_now": -112,
+  "move": "favor",
   "my_pct": 57.1,
   "book_pct": 49.7,
   "edge": 7.4,
@@ -16817,7 +16817,7 @@
   "risk": "Thursday night. Eagles QB Joe Milton out (ankle, Dec 22); model may not price the QB change.",
   "bet_rule": "Watch only: injury news not verified. Over 36.5 at -115 or better; not past 37.5.",
   "basis": "lookup.py nfl PHI HOU: model 64.5%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Over 35.5 -112 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Eagles",
@@ -16837,7 +16837,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "gb-chi-over",
@@ -16865,7 +16865,7 @@
   "risk": "Christmas game. Packers TE Kraft out; Bears TEs Loveland and Carlson out.",
   "bet_rule": "Watch only: below the win-rate bar. Over 48.5 at -115 or better; not past 49.5.",
   "basis": "lookup.py nfl CHI GB: model 54.6%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Over 48.5 -104 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Bears",
@@ -16885,7 +16885,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "buf-den-under",
@@ -16913,7 +16913,7 @@
   "risk": "Christmas game; weather not checked.",
   "bet_rule": "Watch only: below the win-rate bar. Under 52.5 at -115 or better; not below 51.5.",
   "basis": "lookup.py nfl DEN BUF: model 55.4%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Under 52.5 -111 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Broncos",
@@ -16933,7 +16933,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "la-sea-sea35",
@@ -16958,10 +16958,10 @@
   "result": "",
   "legs": "",
   "why": "Model has Seattle by about 5.",
-  "risk": "Christmas night. Rams WR Adams doubtful.",
+  "risk": "Christmas night. Rams WR Adams out. Rams WR Davante Adams now out (Dec 23).",
   "bet_rule": "Watch only: below the win-rate bar. Seahawks -3.5 at -115 or better; not past -3.5.",
   "basis": "lookup.py nfl SEA LA: model 54.5%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Seahawks -3.5 -110 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Seahawks",
@@ -16981,7 +16981,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "la-sea-under",
@@ -16993,8 +16993,8 @@
   "start": "2026-12-25T19:15:00-06:00",
   "pick": "Under 40.5",
   "odds_at_pick": -106,
-  "odds_now": -106,
-  "move": "none",
+  "odds_now": -116,
+  "move": "against",
   "my_pct": 53.5,
   "book_pct": 49.2,
   "edge": 4.3,
@@ -17006,10 +17006,10 @@
   "result": "",
   "legs": "",
   "why": "Model projects 38 total.",
-  "risk": "Christmas night. Rams WR Adams doubtful.",
-  "bet_rule": "Watch only: below the win-rate bar. Under 40.5 at -115 or better; not below 40.",
+  "risk": "Christmas night. Rams WR Adams out. Rams WR Davante Adams now out (Dec 23).",
+  "bet_rule": "Watch only: below the win-rate bar. Watch only: price now -116, past the -115 limit. Under 40.5 at -115 or better; not below 40.",
   "basis": "lookup.py nfl SEA LA: model 57.7%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Under 40.5 -116 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Seahawks",
@@ -17029,7 +17029,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "cin-ind-indplus",
@@ -17042,7 +17042,7 @@
   "pick": "Colts +7",
   "odds_at_pick": -113,
   "odds_now": -113,
-  "move": "none",
+  "move": "favor",
   "my_pct": 56.2,
   "book_pct": 50.8,
   "edge": 5.4,
@@ -17057,7 +17057,7 @@
   "risk": "Saturday. Colts TE Mallory out; Bengals RB Brown questionable.",
   "bet_rule": "Watch only: below the win-rate bar. Colts +7 at -115 or better; not below +6.5.",
   "basis": "lookup.py nfl IND CIN: model 61.6%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Colts +7.5 -113 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Colts",
@@ -17077,7 +17077,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "cin-ind-under",
@@ -17105,7 +17105,7 @@
   "risk": "Saturday.",
   "bet_rule": "Watch only: below the win-rate bar. Under 53.5 at -115 or better; not below 52.5.",
   "basis": "lookup.py nfl IND CIN: model 57.6%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Under 53.5 -101 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Colts",
@@ -17125,7 +17125,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "was-min-under",
@@ -17137,8 +17137,8 @@
   "start": "2026-12-26T19:00:00-06:00",
   "pick": "Under 42.5",
   "odds_at_pick": -111,
-  "odds_now": -111,
-  "move": "none",
+  "odds_now": -107,
+  "move": "favor",
   "my_pct": 61.4,
   "book_pct": 50.2,
   "edge": 11.2,
@@ -17153,7 +17153,7 @@
   "risk": "Saturday night. Commanders WRs Brown and McCaffrey out, Burks doubtful. Model gap is 8+ points; watch only.",
   "bet_rule": "Watch only: injury news not verified. Under 42.5 at -115 or better; not below 41.5.",
   "basis": "lookup.py nfl MIN WAS: model 72.5%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Under 42.5 -107 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Vikings",
@@ -17173,7 +17173,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "car-pit-pitplus",
@@ -17185,8 +17185,8 @@
   "start": "2026-12-27T12:00:00-06:00",
   "pick": "Steelers +3",
   "odds_at_pick": -112,
-  "odds_now": -112,
-  "move": "none",
+  "odds_now": -114,
+  "move": "against",
   "my_pct": 55.8,
   "book_pct": 50.5,
   "edge": 5.3,
@@ -17201,7 +17201,7 @@
   "risk": "Panthers WR Legette and TE Franks out. Steelers QB Mason Rudolph out (hamstring, Dec 22); model may not price the QB change.",
   "bet_rule": "Watch only: injury news not verified. Steelers +3 at -115 or better; not below +2.5.",
   "basis": "lookup.py nfl PIT CAR: model 61.0%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Steelers +3 -114 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Steelers",
@@ -17221,7 +17221,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "car-pit-over",
@@ -17233,8 +17233,8 @@
   "start": "2026-12-27T12:00:00-06:00",
   "pick": "Over 43.5",
   "odds_at_pick": -101,
-  "odds_now": -101,
-  "move": "none",
+  "odds_now": -119,
+  "move": "favor",
   "my_pct": 55.5,
   "book_pct": 48.0,
   "edge": 7.5,
@@ -17249,7 +17249,7 @@
   "risk": "Panthers WR Legette and TE Franks out. Steelers QB Mason Rudolph out (hamstring, Dec 22); model may not price the QB change.",
   "bet_rule": "Watch only: injury news not verified. Over 43.5 at -115 or better; not past 44.5.",
   "basis": "lookup.py nfl PIT CAR: model 63.0%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Over 42.5 -119 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Steelers",
@@ -17269,7 +17269,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "ari-no-ariplus",
@@ -17297,7 +17297,7 @@
   "risk": "Saints QB Shough out (since Dec 1).",
   "bet_rule": "Watch only: below the win-rate bar. Cardinals +6.5 at -115 or better; not below +6.",
   "basis": "lookup.py nfl NO ARI: model 54.9%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Cardinals +6.5 -112 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Saints",
@@ -17317,7 +17317,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "ari-no-over",
@@ -17345,7 +17345,7 @@
   "risk": "Saints QB Shough out (since Dec 1). Model gap is 8+ points; watch only.",
   "bet_rule": "Watch only: injury news not verified. Over 44.5 at -115 or better; not past 45.5.",
   "basis": "lookup.py nfl NO ARI: model 68.4%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Over 44.5 -110 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Saints",
@@ -17365,7 +17365,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "cle-bal-cleplus",
@@ -17377,8 +17377,8 @@
   "start": "2026-12-27T12:00:00-06:00",
   "pick": "Browns +3",
   "odds_at_pick": -116,
-  "odds_now": -116,
-  "move": "none",
+  "odds_now": -109,
+  "move": "favor",
   "my_pct": 55.6,
   "book_pct": 51.4,
   "edge": 4.2,
@@ -17393,7 +17393,7 @@
   "risk": "Browns QB Watson out (since Dec 1); Ravens WRs Bateman and Walker out.",
   "bet_rule": "Watch only: below the win-rate bar. Browns +3 at -120 or better; not below +2.5.",
   "basis": "lookup.py nfl BAL CLE: model 59.9%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Browns +3 -109 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Ravens",
@@ -17413,7 +17413,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "lac-mia-miaplus",
@@ -17441,7 +17441,7 @@
   "risk": "Chargers RB Vidal out.",
   "bet_rule": "Watch only: below the win-rate bar. Dolphins +4.5 at -115 or better; not below +4.",
   "basis": "lookup.py nfl MIA LAC: model 59.7%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Dolphins +4.5 -114 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Dolphins",
@@ -17461,7 +17461,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "ne-nyj-neplus",
@@ -17473,8 +17473,8 @@
   "start": "2026-12-27T12:00:00-06:00",
   "pick": "Patriots +1.5",
   "odds_at_pick": -104,
-  "odds_now": -104,
-  "move": "none",
+  "odds_now": -107,
+  "move": "favor",
   "my_pct": 62.4,
   "book_pct": 48.8,
   "edge": 13.6,
@@ -17489,7 +17489,7 @@
   "risk": "Patriots WR A.J. Brown out. Model gap is 8+ points; watch only.",
   "bet_rule": "Watch only: injury news not verified. Patriots +1.5 at -115 or better; not below +1.",
   "basis": "lookup.py nfl NYJ NE: model 75.9%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Patriots +2.5 -107 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Jets",
@@ -17509,7 +17509,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  },
  {
   "id": "ne-nyj-over",
@@ -17521,8 +17521,8 @@
   "start": "2026-12-27T12:00:00-06:00",
   "pick": "Over 40.5",
   "odds_at_pick": -115,
-  "odds_now": -115,
-  "move": "none",
+  "odds_now": -103,
+  "move": "against",
   "my_pct": 57.5,
   "book_pct": 51.2,
   "edge": 6.3,
@@ -17534,10 +17534,10 @@
   "result": "",
   "legs": "",
   "why": "Model projects 45 total.",
-  "risk": "Patriots WR A.J. Brown out.",
+  "risk": "Patriots WR A.J. Brown out. Line moved to 41.5, the limit.",
   "bet_rule": "Watch only: below the win-rate bar. Over 40.5 at -115 or better; not past 41.5.",
   "basis": "lookup.py nfl NYJ NE: model 63.8%. Blend 0.5/0.5. ScoresAndOdds Week 16 line (stored copy, Dec 23 04:28 UTC).",
-  "timing": "Wait: check injury reports closer to kickoff",
+  "timing": "Line now Over 41.5 -103 (ScoresAndOdds stored copy, Dec 24 05:07 UTC). Wait: check injury reports closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Jets",
@@ -17557,6 +17557,6 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-23T12:30:00Z"
+  "updated": "2026-12-24T12:10:00Z"
  }
 ]
