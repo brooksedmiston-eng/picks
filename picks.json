@@ -16811,7 +16811,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects 41 total.",
   "risk": "Thursday night. Eagles QB Joe Milton out (ankle, Dec 22); model may not price the QB change.",
@@ -16837,7 +16837,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z",
+  "final": "HOU 17, PHI 13 (30 total)"
  },
  {
   "id": "gb-chi-over",
@@ -16885,7 +16886,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "buf-den-under",
@@ -16933,7 +16934,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "la-sea-sea35",
@@ -16981,7 +16982,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "la-sea-under",
@@ -17029,7 +17030,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "cin-ind-indplus",
@@ -17077,7 +17078,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "cin-ind-under",
@@ -17125,7 +17126,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "was-min-under",
@@ -17173,7 +17174,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "car-pit-pitplus",
@@ -17221,7 +17222,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "car-pit-over",
@@ -17269,7 +17270,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "ari-no-ariplus",
@@ -17317,7 +17318,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "ari-no-over",
@@ -17365,7 +17366,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "cle-bal-cleplus",
@@ -17413,7 +17414,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "lac-mia-miaplus",
@@ -17461,7 +17462,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "ne-nyj-neplus",
@@ -17509,7 +17510,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  },
  {
   "id": "ne-nyj-over",
@@ -17557,6 +17558,6 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-24T12:10:00Z"
+  "updated": "2026-12-25T05:10:00Z"
  }
 ]
