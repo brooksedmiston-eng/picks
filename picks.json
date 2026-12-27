@@ -17056,7 +17056,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model has Cincinnati by about 4.",
   "risk": "Saturday. Colts TE Mallory out; Bengals RB Brown questionable.",
@@ -17082,7 +17082,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z",
+  "final": "CIN 41, IND 23 (CIN by 18)"
  },
  {
   "id": "cin-ind-under",
@@ -17104,7 +17105,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects 51 total.",
   "risk": "Saturday.",
@@ -17130,7 +17131,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z",
+  "final": "CIN 41, IND 23 (64 total)"
  },
  {
   "id": "was-min-under",
@@ -17152,7 +17154,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model projects 35 total.",
   "risk": "Saturday night. Commanders WRs Brown and McCaffrey out, Burks doubtful. Model gap is 8+ points; watch only. Commanders WR Burks now out (Dec 24).",
@@ -17178,7 +17180,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z",
+  "final": "WAS 17, MIN 10 (27 total)"
  },
  {
   "id": "car-pit-pitplus",
@@ -17226,7 +17229,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z"
  },
  {
   "id": "car-pit-over",
@@ -17274,7 +17277,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z"
  },
  {
   "id": "ari-no-ariplus",
@@ -17322,7 +17325,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z"
  },
  {
   "id": "ari-no-over",
@@ -17370,7 +17373,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z"
  },
  {
   "id": "cle-bal-cleplus",
@@ -17418,7 +17421,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z"
  },
  {
   "id": "lac-mia-miaplus",
@@ -17466,7 +17469,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z"
  },
  {
   "id": "ne-nyj-neplus",
@@ -17514,7 +17517,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z"
  },
  {
   "id": "ne-nyj-over",
@@ -17562,6 +17565,6 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-26T12:10:00Z"
+  "updated": "2026-12-27T05:10:00Z"
  }
 ]
