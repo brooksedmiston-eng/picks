@@ -17203,7 +17203,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model has this about even.",
   "risk": "Panthers WR Legette and TE Franks out. Steelers QB Mason Rudolph out (hamstring, Dec 22); model may not price the QB change. Panthers TE Waller doubtful (Dec 26). Steelers TE Freiermuth out (Dec 26).",
@@ -17229,7 +17229,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-27T12:10:00Z"
+  "updated": "2026-12-27T22:10:00Z",
+  "final": "CAR 16, PIT 6 (CAR by 10)"
  },
  {
   "id": "car-pit-over",
@@ -17251,7 +17252,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects 48 total.",
   "risk": "Panthers WR Legette and TE Franks out. Steelers QB Mason Rudolph out (hamstring, Dec 22); model may not price the QB change. Steelers TE Freiermuth out (Dec 26).",
@@ -17277,7 +17278,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-27T12:10:00Z"
+  "updated": "2026-12-27T22:10:00Z",
+  "final": "CAR 16, PIT 6 (22 total)"
  },
  {
   "id": "ari-no-ariplus",
@@ -17299,7 +17301,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model has New Orleans by about 5.",
   "risk": "Saints QB Shough out (since Dec 1).",
@@ -17325,7 +17327,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-27T12:10:00Z"
+  "updated": "2026-12-27T22:10:00Z",
+  "final": "ARI 16, NO 41 (NO by 25)"
  },
  {
   "id": "ari-no-over",
@@ -17347,7 +17350,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model projects 51 total.",
   "risk": "Saints QB Shough out (since Dec 1). Model gap is 8+ points; watch only.",
@@ -17373,7 +17376,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-27T12:10:00Z"
+  "updated": "2026-12-27T22:10:00Z",
+  "final": "ARI 16, NO 41 (57 total)"
  },
  {
   "id": "cle-bal-cleplus",
@@ -17395,7 +17399,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "P",
   "legs": "",
   "why": "Model has this about even.",
   "risk": "Browns QB Watson out (since Dec 1); Ravens WRs Bateman and Walker out.",
@@ -17421,7 +17425,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-27T12:10:00Z"
+  "updated": "2026-12-27T22:10:00Z",
+  "final": "CLE 20, BAL 23 (BAL by 3)"
  },
  {
   "id": "lac-mia-miaplus",
@@ -17443,7 +17448,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has Miami by about 2.",
   "risk": "Chargers RB Vidal out. Chargers WR Tre\u2019 Harris out; Dolphins WR Reagor out (Dec 26).",
@@ -17469,7 +17474,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-27T12:10:00Z"
+  "updated": "2026-12-27T22:10:00Z",
+  "final": "LAC 22, MIA 20 (LAC by 2)"
  },
  {
   "id": "ne-nyj-neplus",
@@ -17491,7 +17497,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model has New England by about 6.",
   "risk": "Patriots WR A.J. Brown out. Model gap is 8+ points; watch only. Patriots RB Henderson out (illness, Dec 26). Patriots QB Tommy DeVito questionable (chest, Dec 26).",
@@ -17517,7 +17523,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-27T12:10:00Z"
+  "updated": "2026-12-27T22:10:00Z",
+  "final": "NE 0, NYJ 34"
  },
  {
   "id": "ne-nyj-over",
@@ -17539,7 +17546,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "L",
   "legs": "",
   "why": "Model projects 45 total.",
   "risk": "Patriots WR A.J. Brown out. Patriots RB Henderson out (illness, Dec 26). Patriots QB Tommy DeVito questionable (chest, Dec 26).",
@@ -17565,6 +17572,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-27T12:10:00Z"
+  "updated": "2026-12-27T22:10:00Z",
+  "final": "NE 0, NYJ 34 (34 total)"
  }
 ]
