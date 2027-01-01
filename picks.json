@@ -17696,7 +17696,7 @@
   "result": "",
   "legs": "",
   "why": "Model has Jaguars by about 11.",
-  "risk": "Commanders: WRs Burks, Dyami Brown, McCaffrey out; Jaguars: no injuries listed (injury report, Dec 29). Weather not checked yet.",
+  "risk": "Jaguars WR Brian Thomas now OUT (hamstring, Dec 31). Commanders: WRs Burks, Dyami Brown, McCaffrey out; Jaguars: no injuries listed (injury report, Dec 29). Weather not checked yet.",
   "bet_rule": "Watch only: below the win-rate bar. Jaguars -7 at -115 or better; not past -8.",
   "basis": "lookup.py nfl JAX WAS: model 63.1%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
   "timing": "Line now Jaguars -6.5 -110 (ScoresAndOdds stored copy, Dec 30 02:59 UTC). Wait: check injury reports and weather closer to kickoff",
@@ -17719,7 +17719,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "was-jax-jaxml",
@@ -17731,23 +17731,23 @@
   "start": "2027-01-02T15:30:00-06:00",
   "pick": "Jaguars ML",
   "odds_at_pick": -305,
-  "odds_now": -309,
+  "odds_now": -315,
   "move": "against",
-  "my_pct": 78.1,
-  "book_pct": 72.6,
-  "edge": 5.5,
+  "my_pct": 78.2,
+  "book_pct": 72.9,
+  "edge": 5.3,
   "stake": 10,
-  "to_win": 3.24,
+  "to_win": 3.17,
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
   "result": "",
   "legs": "",
   "why": "Model has Jaguars by about 11. Heavy favorite: $10.00 wins $3.28. Big favorite: $10 wins $3.28. Jaguars are 1st in net rating and 6-1 at home; Washington has three WRs out.",
-  "risk": "Commanders: WRs Burks, Dyami Brown, McCaffrey out; Jaguars: no injuries listed (injury report, Dec 29). Weather not checked yet.",
+  "risk": "Jaguars WR Brian Thomas now OUT (hamstring, Dec 31). Commanders: WRs Burks, Dyami Brown, McCaffrey out; Jaguars: see above (injury report, Dec 29). Weather not checked yet.",
   "bet_rule": "Staked: win-rate rule. Jaguars ML at -320 or better.",
   "basis": "lookup.py nfl JAX WAS: model 83.5%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Jaguars ML -309 (ScoresAndOdds stored copy, Dec 31 04:49 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Jaguars ML -315 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Jaguars",
@@ -17766,7 +17766,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "was-jax-under",
@@ -17830,8 +17830,8 @@
   "start": "2027-01-02T19:00:00-06:00",
   "pick": "Under 43.5",
   "odds_at_pick": -113,
-  "odds_now": -113,
-  "move": "none",
+  "odds_now": 102,
+  "move": "favor",
   "my_pct": 56.2,
   "book_pct": 50.6,
   "edge": 5.6,
@@ -17846,7 +17846,7 @@
   "risk": "Chiefs: WR Royals out; Chargers: WR Tre\u2019 Harris out (injury report, Dec 29). Weather not checked yet.",
   "bet_rule": "Watch only: below the win-rate bar. Under 43.5 at -115 or better; not below 42.5.",
   "basis": "lookup.py nfl LAC KC: model 61.9%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Under 43.5 -113 (ScoresAndOdds stored copy, Dec 29 01:49 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Under 43.5 102 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Chargers",
@@ -17866,7 +17866,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "la-tb-bucplus",
@@ -17914,7 +17914,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "min-nyj-jetplus",
@@ -17924,13 +17924,13 @@
   "sport": "NFL",
   "game": "Vikings @ Jets",
   "start": "2027-01-03T12:00:00-06:00",
-  "pick": "Jets +4.5",
+  "pick": "Jets +3.5",
   "odds_at_pick": -108,
-  "odds_now": -120,
+  "odds_now": -104,
   "move": "against",
-  "my_pct": 55.7,
-  "book_pct": 52.2,
-  "edge": 3.5,
+  "my_pct": 52.4,
+  "book_pct": 48.8,
+  "edge": 3.6,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -17940,16 +17940,16 @@
   "legs": "",
   "why": "Model has Vikings by about 2.",
   "risk": "Jets QB Geno Smith QUESTIONABLE (knee, Dec 29). Vikings: TE Bartholomew out; Jets: no injuries listed (injury report, Dec 29). Weather not checked yet.",
-  "bet_rule": "Watch only: injury news not verified. Jets +4.5 at -115 or better; not below +3.5. Price now -120, past -115.",
+  "bet_rule": "Watch only: injury news not verified. Jets +4.5 at -115 or better; not below +3.5. Price now -120, past -115. Line now +3.5, at the limit.",
   "basis": "lookup.py nfl NYJ MIN: model 59.2%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Jets +4.5 -120 (ScoresAndOdds stored copy, Dec 31 04:49 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Jets +3.5 -104 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Jets",
    "away": "Vikings",
    "mkt": "spread",
    "side": "home",
-   "line": 4.5
+   "line": 3.5
   },
   "stats": [
    "MIN 10-5 (away 5-2), last 5 3-2 (+3.6 margin)",
@@ -17962,7 +17962,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "min-nyj-under",
@@ -18010,7 +18010,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "pit-ten-ste15",
@@ -18020,13 +18020,13 @@
   "sport": "NFL",
   "game": "Steelers @ Titans",
   "start": "2027-01-03T12:00:00-06:00",
-  "pick": "Steelers -2.5",
+  "pick": "Steelers -3",
   "odds_at_pick": -107,
-  "odds_now": -110,
+  "odds_now": -102,
   "move": "against",
-  "my_pct": 53.7,
-  "book_pct": 49.8,
-  "edge": 3.9,
+  "my_pct": 52.5,
+  "book_pct": 48.3,
+  "edge": 4.2,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -18036,16 +18036,16 @@
   "legs": "",
   "why": "Model has Steelers by about 5.",
   "risk": "Steelers: QB Rudolph, TE Freiermuth, RB Homer out; Titans: WRs Carnell Tate and Dike out (injury report, Dec 29). Weather not checked yet.",
-  "bet_rule": "Watch only: below the win-rate bar. Steelers -1.5 at -115 or better; not past -2.5. Line now -2.5, at the limit.",
+  "bet_rule": "Watch only: below the win-rate bar. Steelers -1.5 at -115 or better; not past -2.5. Line now -2.5, at the limit. Line now -3, past the -2.5 limit: do not bet.",
   "basis": "lookup.py nfl TEN PIT: model 61.3%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Steelers -2.5 -110 (ScoresAndOdds stored copy, Dec 31 04:49 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Steelers -3 -102 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Titans",
    "away": "Steelers",
    "mkt": "spread",
    "side": "away",
-   "line": -2.5
+   "line": -3
   },
   "stats": [
    "PIT 8-6 (away 2-5), last 5 2-2 (-0.6 margin)",
@@ -18058,7 +18058,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "pit-ten-over",
@@ -18106,7 +18106,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "nyg-dal-giaplus",
@@ -18118,11 +18118,11 @@
   "start": "2027-01-03T12:00:00-06:00",
   "pick": "Giants +3",
   "odds_at_pick": -112,
-  "odds_now": -119,
-  "move": "against",
-  "my_pct": 54.8,
-  "book_pct": 52.0,
-  "edge": 2.8,
+  "odds_now": -113,
+  "move": "favor",
+  "my_pct": 54.1,
+  "book_pct": 51.0,
+  "edge": 3.1,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -18134,7 +18134,7 @@
   "risk": "Giants QB J.J. McCarthy now OUT (thumb, Dec 29); model does not know his backup. Giants: WR Mooney out; Cowboys: WR Mingo out (Dec 30); TE Ferguson, WR Camden Brown out (injury report, Dec 29). Weather not checked yet.",
   "bet_rule": "Watch only: injury news not verified. Giants +3 at -115 or better; not below +2. Price now -119, past -115.",
   "basis": "lookup.py nfl DAL NYG: model 57.7%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Giants +3 -119 (ScoresAndOdds stored copy, Dec 31 04:49 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Giants +3 -113 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Cowboys",
@@ -18154,7 +18154,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "nyg-dal-over",
@@ -18202,7 +18202,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "buf-mia-dolplus",
@@ -18212,13 +18212,13 @@
   "sport": "NFL",
   "game": "Bills @ Dolphins",
   "start": "2027-01-03T12:00:00-06:00",
-  "pick": "Dolphins +15.5",
+  "pick": "Dolphins +16.5",
   "odds_at_pick": -102,
-  "odds_now": -106,
-  "move": "against",
-  "my_pct": 53.3,
-  "book_pct": 49.2,
-  "edge": 4.1,
+  "odds_now": -114,
+  "move": "favor",
+  "my_pct": 56.0,
+  "book_pct": 51.0,
+  "edge": 5.0,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -18230,14 +18230,14 @@
   "risk": "Dolphins backup QB Malik Willis out (core, Dec 29). Bills: TE Latu out; Dolphins: WRs Reagor, Washington, TE Traore out (injury report, Dec 29). Weather not checked yet.",
   "bet_rule": "Watch only: below the win-rate bar. Dolphins +16.5 at -115 or better; not below +15.5. Price now -118, past -115.",
   "basis": "lookup.py nfl MIA BUF: model 60.9%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Dolphins +15.5 -106 (ScoresAndOdds stored copy, Dec 31 04:49 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Dolphins +16.5 -114 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Dolphins",
    "away": "Bills",
    "mkt": "spread",
    "side": "home",
-   "line": 15.5
+   "line": 16.5
   },
   "stats": [
    "BUF 13-2 (away 7-1), last 5 4-1 (+2.8 margin)",
@@ -18250,7 +18250,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "buf-mia-over",
@@ -18260,13 +18260,13 @@
   "sport": "NFL",
   "game": "Bills @ Dolphins",
   "start": "2027-01-03T12:00:00-06:00",
-  "pick": "Over 43.5",
+  "pick": "Over 44.5",
   "odds_at_pick": -111,
-  "odds_now": -111,
-  "move": "none",
-  "my_pct": 56.8,
-  "book_pct": 50.3,
-  "edge": 6.5,
+  "odds_now": -105,
+  "move": "against",
+  "my_pct": 55.2,
+  "book_pct": 49.0,
+  "edge": 6.2,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -18276,16 +18276,16 @@
   "legs": "",
   "why": "Model has Bills by about 14, total about 48.",
   "risk": "Dolphins backup QB Malik Willis out (core, Dec 29). Bills: TE Latu out; Dolphins: WRs Reagor, Washington, TE Traore out (injury report, Dec 29). Weather not checked yet.",
-  "bet_rule": "Watch only: below the win-rate bar. Over 43.5 at -115 or better; not above 44.5.",
+  "bet_rule": "Watch only: below the win-rate bar. Over 43.5 at -115 or better; not above 44.5. Total now 44.5, at the limit.",
   "basis": "lookup.py nfl MIA BUF: model 63.2%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Over 43.5 -111 (ScoresAndOdds stored copy, Dec 29 01:49 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Over 44.5 -105 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Dolphins",
    "away": "Bills",
    "mkt": "total",
    "side": "over",
-   "line": 43.5
+   "line": 44.5
   },
   "stats": [
    "BUF 13-2 (away 7-1), last 5 4-1 (+2.8 margin)",
@@ -18298,23 +18298,23 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "updated": "2027-01-01T12:20:00Z"
  },
  {
   "id": "lv-ari-ariplus",
   "day": "2027-01-03",
-  "tier": "likely",
+  "tier": "pass",
   "confidence": "Medium",
   "sport": "NFL",
   "game": "Raiders @ Cardinals",
   "start": "2027-01-03T15:05:00-06:00",
-  "pick": "Cardinals +5.5",
+  "pick": "Cardinals +4.5",
   "odds_at_pick": -107,
-  "odds_now": -107,
-  "move": "none",
-  "my_pct": 53.5,
-  "book_pct": 49.5,
-  "edge": 4.0,
+  "odds_now": -105,
+  "move": "against",
+  "my_pct": 51.1,
+  "book_pct": 49.0,
+  "edge": 2.1,
   "stake": 0,
   "to_win": 0,
   "kalshi_pct": null,
@@ -18322,18 +18322,18 @@
   "pm_note": "not checked this run",
   "result": "",
   "legs": "",
-  "why": "Model has Raiders by about 3.",
+  "why": "Dropped: line fell from +5.5 to +4.5; my 51.1% is below the price, so no edge. Model has Raiders by about 3.",
   "risk": "Raiders: TE Mayer out; Cardinals: TE Quitoriano out (injury report, Dec 29). Weather not checked yet.",
-  "bet_rule": "Watch only: below the win-rate bar. Cardinals +5.5 at -115 or better; not below +4.5.",
+  "bet_rule": "Dropped: line +4.5 at -105, price too short.",
   "basis": "lookup.py nfl ARI LV: model 57.6%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Raiders -6; Cardinals price not shown (ScoresAndOdds stored copy, Dec 30 02:59 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Cardinals +4.5 -105 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
   "live": {
    "lg": "football/nfl",
    "home": "Cardinals",
    "away": "Raiders",
    "mkt": "spread",
    "side": "home",
-   "line": 5.5
+   "line": 4.5
   },
   "stats": [
    "LV 5-9 (away 4-3), last 5 1-4 (-8.6 margin)",
@@ -18345,7 +18345,11 @@
    "Stats lean: mixed (1 for, 2 against)"
   ],
   "unverified": false,
-  "watch_top2": true,
-  "updated": "2027-01-01T05:15:00Z"
+  "watch_top2": false,
+  "updated": "2027-01-01T12:20:00Z",
+  "dropped": true,
+  "dropped_from": "likely",
+  "was_edge": 4.0,
+  "dropped_at": "2027-01-01T12:20:00Z"
  }
 ]
