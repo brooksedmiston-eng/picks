@@ -17595,7 +17595,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has Bengals by about 6. Line moved from +8.5 to +10.5.",
   "risk": "Edge now 9+ points after the move to +11.5; treat as unverified. Ravens: WR Bateman, WR Walker out; Bengals: RB Chase Brown, WR Colbie Young out (injury report, Dec 29). Weather not checked yet.",
@@ -17621,7 +17621,8 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z",
+  "final": "CIN 37, BAL 30 (CIN by 7; total 67)"
  },
  {
   "id": "bal-cin-over",
@@ -17643,7 +17644,7 @@
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
-  "result": "",
+  "result": "W",
   "legs": "",
   "why": "Model has Bengals by about 6, total about 54.",
   "risk": "Ravens: WR Bateman, WR Walker out; Bengals: RB Chase Brown, WR Colbie Young out (injury report, Dec 29). Weather not checked yet.",
@@ -17669,7 +17670,8 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z",
+  "final": "CIN 37, BAL 30 (CIN by 7; total 67)"
  },
  {
   "id": "was-jax-jag7",
@@ -17717,7 +17719,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "was-jax-jaxml",
@@ -17764,7 +17766,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "was-jax-under",
@@ -17864,7 +17866,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "la-tb-bucplus",
@@ -17912,7 +17914,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "min-nyj-jetplus",
@@ -17960,7 +17962,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "min-nyj-under",
@@ -18008,7 +18010,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "pit-ten-ste15",
@@ -18056,7 +18058,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "pit-ten-over",
@@ -18104,7 +18106,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "nyg-dal-giaplus",
@@ -18152,7 +18154,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "nyg-dal-over",
@@ -18200,7 +18202,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "buf-mia-dolplus",
@@ -18248,7 +18250,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "buf-mia-over",
@@ -18296,7 +18298,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  },
  {
   "id": "lv-ari-ariplus",
@@ -18344,6 +18346,6 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2026-12-31T12:20:00Z"
+  "updated": "2027-01-01T05:15:00Z"
  }
 ]
