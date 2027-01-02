@@ -17719,7 +17719,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "was-jax-jaxml",
@@ -17731,23 +17731,23 @@
   "start": "2027-01-02T15:30:00-06:00",
   "pick": "Jaguars ML",
   "odds_at_pick": -305,
-  "odds_now": -315,
-  "move": "against",
-  "my_pct": 78.2,
-  "book_pct": 72.9,
-  "edge": 5.3,
+  "odds_now": -306,
+  "move": "favor",
+  "my_pct": 78.0,
+  "book_pct": 72.5,
+  "edge": 5.5,
   "stake": 10,
-  "to_win": 3.17,
+  "to_win": 3.27,
   "kalshi_pct": null,
   "poly_pct": null,
   "pm_note": "not checked this run",
   "result": "",
   "legs": "",
-  "why": "Model has Jaguars by about 11. Heavy favorite: $10.00 wins $3.28. Big favorite: $10 wins $3.28. Jaguars are 1st in net rating and 6-1 at home; Washington has three WRs out.",
+  "why": "Model has Jaguars by about 11. Heavy favorite: $10.00 wins $3.27. Jaguars are 1st in net rating and 6-1 at home; Washington has three WRs out.",
   "risk": "Jaguars WR Brian Thomas now OUT (hamstring, Dec 31). Commanders: WRs Burks, Dyami Brown, McCaffrey out; Jaguars: see above (injury report, Dec 29). Weather not checked yet.",
   "bet_rule": "Staked: win-rate rule. Jaguars ML at -320 or better.",
   "basis": "lookup.py nfl JAX WAS: model 83.5%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Jaguars ML -315 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Jaguars ML -306 (ScoresAndOdds stored copy, Jan 2 12:58 UTC). Within the -320 limit.",
   "live": {
    "lg": "football/nfl",
    "home": "Jaguars",
@@ -17766,7 +17766,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "was-jax-under",
@@ -17846,7 +17846,7 @@
   "risk": "Chiefs: WR Royals out; Chargers: WR Tre\u2019 Harris out (injury report, Dec 29). Weather not checked yet.",
   "bet_rule": "Watch only: below the win-rate bar. Under 43.5 at -115 or better; not below 42.5.",
   "basis": "lookup.py nfl LAC KC: model 61.9%. Blend 0.5/0.5. ScoresAndOdds Week 17 line (stored copy, Dec 29 01:49 UTC).",
-  "timing": "Line now Under 43.5 102 (ScoresAndOdds stored copy, Jan 1 04:58 UTC). Wait: check injury reports and weather closer to kickoff",
+  "timing": "Line now Under 43.5 +102; spread moved to Chiefs -7 (ScoresAndOdds stored copy, Jan 2 12:58 UTC).",
   "live": {
    "lg": "football/nfl",
    "home": "Chargers",
@@ -17866,7 +17866,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "la-tb-bucplus",
@@ -17914,7 +17914,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "min-nyj-jetplus",
@@ -17962,7 +17962,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "min-nyj-under",
@@ -18010,7 +18010,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "pit-ten-ste15",
@@ -18058,7 +18058,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "pit-ten-over",
@@ -18106,7 +18106,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "nyg-dal-giaplus",
@@ -18154,7 +18154,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "nyg-dal-over",
@@ -18202,7 +18202,7 @@
   ],
   "unverified": true,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "buf-mia-dolplus",
@@ -18250,7 +18250,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "buf-mia-over",
@@ -18298,7 +18298,7 @@
   ],
   "unverified": false,
   "watch_top2": true,
-  "updated": "2027-01-01T12:20:00Z"
+  "updated": "2027-01-02T17:10:00Z"
  },
  {
   "id": "lv-ari-ariplus",
